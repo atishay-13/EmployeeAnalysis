@@ -1,0 +1,34 @@
+{
+  "evaluation_id": "56d3f204-0234-4e7b-a1c4-671f20b64ab7",
+  "company_name": "Test Company",
+  "model_used": "advanced",
+  "total_employees": 100,
+  "clusters_identified": 15,
+  "timestamp": "2025-10-02T01:00:40.360452",
+  "performance_summary": {
+    "high_performers": 2,
+    "solid_contributors": 2,
+    "needs_improvement": 11,
+    "retention_risk_level": "Medium"
+  },
+  "key_insights": [
+    {
+      "category": "Talent Retention",
+      "priority": "High",
+      "action": "Focus on retaining 2 high-performing employee segments",
+      "expected_impact": "Reduce turnover of top talent by 25%"
+    },
+    {
+      "category": "Performance Improvement",
+      "priority": "Medium",
+      "action": "Develop improvement programs for 11 underperforming segments",
+      "expected_impact": "Increase overall productivity by 15%"
+    },
+    {
+      "category": "Career Development",
+      "priority": "Medium",
+      "action": "Create personalized development pathways based on cluster analysis",
+      "expected_impact": "Improve employee satisfaction and internal mobility"
+    }
+  ]
+}

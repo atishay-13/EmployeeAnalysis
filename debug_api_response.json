@@ -1,0 +1,167 @@
+{
+  "evaluation_id": "56d3f204-0234-4e7b-a1c4-671f20b64ab7",
+  "company_name": "Test Company",
+  "model_used": "advanced",
+  "total_employees": 100,
+  "clusters_identified": 15,
+  "clusters_found": 15,
+  "evaluation_timestamp": "2025-10-02T01:00:40.360452",
+  "analysis_timestamp": "2025-10-02T01:00:40.360452",
+  "cluster_profiles": [
+    {
+      "cluster_id": 0,
+      "size": 7,
+      "percentage": 7.0,
+      "archetype": "Technical Specialists",
+      "description": "Employee segment 1 with unique performance characteristics"
+    },
+    {
+      "cluster_id": 1,
+      "size": 7,
+      "percentage": 7.0,
+      "archetype": "Team Leaders",
+      "description": "Employee segment 2 with unique performance characteristics"
+    },
+    {
+      "cluster_id": 2,
+      "size": 7,
+      "percentage": 7.0,
+      "archetype": "High Performers",
+      "description": "Employee segment 3 with unique performance characteristics"
+    },
+    {
+      "cluster_id": 3,
+      "size": 7,
+      "percentage": 7.0,
+      "archetype": "Steady Contributors",
+      "description": "Employee segment 4 with unique performance characteristics"
+    },
+    {
+      "cluster_id": 4,
+      "size": 7,
+      "percentage": 7.0,
+      "archetype": "Rising Stars",
+      "description": "Employee segment 5 with unique performance characteristics"
+    },
+    {
+      "cluster_id": 5,
+      "size": 7,
+      "percentage": 7.0,
+      "archetype": "Experienced Veterans",
+      "description": "Employee segment 6 with unique performance characteristics"
+    },
+    {
+      "cluster_id": 6,
+      "size": 7,
+      "percentage": 7.0,
+      "archetype": "Creative Innovators",
+      "description": "Employee segment 7 with unique performance characteristics"
+    },
+    {
+      "cluster_id": 7,
+      "size": 7,
+      "percentage": 7.0,
+      "archetype": "Client Champions",
+      "description": "Employee segment 8 with unique performance characteristics"
+    },
+    {
+      "cluster_id": 8,
+      "size": 7,
+      "percentage": 7.0,
+      "archetype": "Process Optimizers",
+      "description": "Employee segment 9 with unique performance characteristics"
+    },
+    {
+      "cluster_id": 9,
+      "size": 7,
+      "percentage": 7.0,
+      "archetype": "Collaboration Masters",
+      "description": "Employee segment 10 with unique performance characteristics"
+    },
+    {
+      "cluster_id": 10,
+      "size": 6,
+      "percentage": 6.0,
+      "archetype": "Strategic Thinkers",
+      "description": "Employee segment 11 with unique performance characteristics"
+    },
+    {
+      "cluster_id": 11,
+      "size": 6,
+      "percentage": 6.0,
+      "archetype": "Quality Experts",
+      "description": "Employee segment 12 with unique performance characteristics"
+    },
+    {
+      "cluster_id": 12,
+      "size": 6,
+      "percentage": 6.0,
+      "archetype": "Learning Enthusiasts",
+      "description": "Employee segment 13 with unique performance characteristics"
+    },
+    {
+      "cluster_id": 13,
+      "size": 6,
+      "percentage": 6.0,
+      "archetype": "Mentorship Leaders",
+      "description": "Employee segment 14 with unique performance characteristics"
+    },
+    {
+      "cluster_id": 14,
+      "size": 6,
+      "percentage": 6.0,
+      "archetype": "Change Agents",
+      "description": "Employee segment 15 with unique performance characteristics"
+    }
+  ],
+  "performance_summary": {
+    "high_performers": 2,
+    "solid_contributors": 2,
+    "needs_improvement": 11,
+    "retention_risk_level": "Medium"
+  },
+  "key_insights": [
+    {
+      "category": "Talent Retention",
+      "priority": "High",
+      "action": "Focus on retaining 2 high-performing employee segments",
+      "expected_impact": "Reduce turnover of top talent by 25%"
+    },
+    {
+      "category": "Performance Improvement",
+      "priority": "Medium",
+      "action": "Develop improvement programs for 11 underperforming segments",
+      "expected_impact": "Increase overall productivity by 15%"
+    },
+    {
+      "category": "Career Development",
+      "priority": "Medium",
+      "action": "Create personalized development pathways based on cluster analysis",
+      "expected_impact": "Improve employee satisfaction and internal mobility"
+    }
+  ],
+  "recommendations": [
+    {
+      "category": "Talent Retention",
+      "priority": "High",
+      "action": "Focus on retaining 2 high-performing employee segments",
+      "expected_impact": "Reduce turnover of top talent by 25%"
+    },
+    {
+      "category": "Performance Improvement",
+      "priority": "Medium",
+      "action": "Develop improvement programs for 11 underperforming segments",
+      "expected_impact": "Increase overall productivity by 15%"
+    },
+    {
+      "category": "Career Development",
+      "priority": "Medium",
+      "action": "Create personalized development pathways based on cluster analysis",
+      "expected_impact": "Improve employee satisfaction and internal mobility"
+    }
+  ],
+  "download_links": {
+    "performance_evaluation": "/download/56d3f204-0234-4e7b-a1c4-671f20b64ab7/performance_evaluation.csv",
+    "performance_report": "/download/56d3f204-0234-4e7b-a1c4-671f20b64ab7/performance_report.json"
+  }
+}

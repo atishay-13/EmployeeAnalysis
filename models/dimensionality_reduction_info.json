@@ -1,0 +1,26 @@
+{
+  "original_features": 18,
+  "pca_components": 16,
+  "umap_components": 15,
+  "pca_variance_explained": 0.9544284873449499,
+  "feature_names": [
+    "age",
+    "salary",
+    "performance_score",
+    "years_at_company",
+    "internal_email_response_time",
+    "collaboration_tool_activity",
+    "meeting_participation_score",
+    "task_resolution_time",
+    "code_commits",
+    "client_satisfaction_score",
+    "error_defect_rate",
+    "training_hours_completed",
+    "skill_acquisition_rate",
+    "mentorship_participation",
+    "pto_sick_leave_usage",
+    "employee_survey_score",
+    "gender_encoded",
+    "department_encoded"
+  ]
+}

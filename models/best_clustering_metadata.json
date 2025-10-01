@@ -1,0 +1,6 @@
+{
+  "method": "KMeans_7",
+  "n_clusters": 7,
+  "silhouette_score": 0.6929818391799927,
+  "calinski_harabasz_score": 65946.42823878325
+}

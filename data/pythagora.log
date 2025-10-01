@@ -1,0 +1,55 @@
+2025-10-01T21:08:17.399Z INFO SharedStateManager initialized
+2025-10-01T21:08:17.400Z INFO Is remote: false
+2025-10-01T21:08:17.400Z INFO Starting Local. Installation path: /Users/atishaymalik/Desktop/MY AI
+2025-10-01T21:08:17.400Z INFO [MainProvider] Creating new MainProvider instance...
+2025-10-01T21:08:17.401Z INFO Installation path exists: /Users/atishaymalik/Desktop/MY AI
+2025-10-01T21:08:17.401Z INFO Initializing database with URL: file:/Users/atishaymalik/Desktop/MY AI/pythagora-core/data/database/pythagora.db
+2025-10-01T21:08:17.402Z INFO [/Users/atishaymalik/.vscode/extensions/pythagoratechnologies.pythagora-vs-code-2.5.11] Project root:
+2025-10-01T21:08:17.402Z INFO [/Users/atishaymalik/.vscode/extensions/pythagoratechnologies.pythagora-vs-code-2.5.11/prisma/schema.prisma] Schema path:
+2025-10-01T21:08:17.402Z INFO [file:/Users/atishaymalik/Desktop/MY AI/pythagora-core/data/database/pythagora.db] Database URL:
+2025-10-01T21:08:17.402Z INFO [true] Schema exists:
+2025-10-01T21:08:17.402Z INFO Running prisma generate first...
+2025-10-01T21:08:18.397Z INFO [Prisma schema loaded from prisma/schema.prisma
+
+✔ Generated Prisma Client (6.16.3) to ./src/generated/prisma in 192ms
+
+] Prisma generate result:
+2025-10-01T21:08:18.397Z INFO Running prisma db push to sync schema...
+2025-10-01T21:08:19.379Z INFO [Prisma schema loaded from prisma/schema.prisma
+Datasource "db": SQLite database "pythagora.db" at "file:/Users/atishaymalik/Desktop/MY AI/pythagora-core/data/database/pythagora.db"
+
+The database is already in sync with the Prisma schema.
+
+Running generate... (Use --skip-generate to skip the generators)
+[2K[1A[2K[GRunning generate... - Prisma Client
+[2K[1A[2K[G✔ Generated Prisma Client (6.16.3) to ./src/generated/prisma in 148ms
+
+] Prisma db push result:
+2025-10-01T21:08:19.379Z INFO Database initialized successfully
+2025-10-01T21:08:19.380Z INFO [Migration] Checking for database migration...
+2025-10-01T21:08:21.513Z INFO [Migration] No migration needed
+2025-10-01T21:08:25.702Z INFO Closing entire Pythagora extension...
+2025-10-01T21:08:25.705Z ERROR Error closing extension
+Error: Canceled
+Stack: Canceled: Canceled
+    at new XN (file:///private/var/folders/1x/3kpj8_nn3pg4ds1q_r8lg55h0000gn/T/AppTranslocation/C0315404-D6E0-4538-A66F-1A14414998EE/d/Visual%20Studio%20Code.app/Contents/Resources/app/out/vs/workbench/api/node/extensionHostProcess.js:29:111538)
+    at f5.U (file:///private/var/folders/1x/3kpj8_nn3pg4ds1q_r8lg55h0000gn/T/AppTranslocation/C0315404-D6E0-4538-A66F-1A14414998EE/d/Visual%20Studio%20Code.app/Contents/Resources/app/out/vs/workbench/api/node/extensionHostProcess.js:29:116148)
+    at Proxy.s.<computed>.n.charCodeAt.s.<computed> (file:///private/var/folders/1x/3kpj8_nn3pg4ds1q_r8lg55h0000gn/T/AppTranslocation/C0315404-D6E0-4538-A66F-1A14414998EE/d/Visual%20Studio%20Code.app/Contents/Resources/app/out/vs/workbench/api/node/extensionHostProcess.js:29:113642)
+    at Wb.g (file:///private/var/folders/1x/3kpj8_nn3pg4ds1q_r8lg55h0000gn/T/AppTranslocation/C0315404-D6E0-4538-A66F-1A14414998EE/d/Visual%20Studio%20Code.app/Contents/Resources/app/out/vs/workbench/api/node/extensionHostProcess.js:119:41004)
+    at Wb.executeCommand (file:///private/var/folders/1x/3kpj8_nn3pg4ds1q_r8lg55h0000gn/T/AppTranslocation/C0315404-D6E0-4538-A66F-1A14414998EE/d/Visual%20Studio%20Code.app/Contents/Resources/app/out/vs/workbench/api/node/extensionHostProcess.js:119:40508)
+    at Object.executeCommand (file:///private/var/folders/1x/3kpj8_nn3pg4ds1q_r8lg55h0000gn/T/AppTranslocation/C0315404-D6E0-4538-A66F-1A14414998EE/d/Visual%20Studio%20Code.app/Contents/Resources/app/out/vs/workbench/api/node/extensionHostProcess.js:170:31026)
+    at closeEntirePythagoraExtension (/Users/atishaymalik/.vscode/extensions/pythagoratechnologies.pythagora-vs-code-2.5.11/out/extension.js:380:31)
+    at Object.deactivate (/Users/atishaymalik/.vscode/extensions/pythagoratechnologies.pythagora-vs-code-2.5.11/out/extension.js:290:15)
+    at PJ.eb (file:///private/var/folders/1x/3kpj8_nn3pg4ds1q_r8lg55h0000gn/T/AppTranslocation/C0315404-D6E0-4538-A66F-1A14414998EE/d/Visual%20Studio%20Code.app/Contents/Resources/app/out/vs/workbench/api/node/extensionHostProcess.js:123:11724)
+    at file:///private/var/folders/1x/3kpj8_nn3pg4ds1q_r8lg55h0000gn/T/AppTranslocation/C0315404-D6E0-4538-A66F-1A14414998EE/d/Visual%20Studio%20Code.app/Contents/Resources/app/out/vs/workbench/api/node/extensionHostProcess.js:123:9874
+    at Array.map (<anonymous>)
+    at PJ.$ (file:///private/var/folders/1x/3kpj8_nn3pg4ds1q_r8lg55h0000gn/T/AppTranslocation/C0315404-D6E0-4538-A66F-1A14414998EE/d/Visual%20Studio%20Code.app/Contents/Resources/app/out/vs/workbench/api/node/extensionHostProcess.js:123:9862)
+    at PJ.terminate (file:///private/var/folders/1x/3kpj8_nn3pg4ds1q_r8lg55h0000gn/T/AppTranslocation/C0315404-D6E0-4538-A66F-1A14414998EE/d/Visual%20Studio%20Code.app/Contents/Resources/app/out/vs/workbench/api/node/extensionHostProcess.js:123:10105)
+    at v2.terminate (file:///private/var/folders/1x/3kpj8_nn3pg4ds1q_r8lg55h0000gn/T/AppTranslocation/C0315404-D6E0-4538-A66F-1A14414998EE/d/Visual%20Studio%20Code.app/Contents/Resources/app/out/vs/workbench/api/node/extensionHostProcess.js:124:1434)
+    at us (file:///private/var/folders/1x/3kpj8_nn3pg4ds1q_r8lg55h0000gn/T/AppTranslocation/C0315404-D6E0-4538-A66F-1A14414998EE/d/Visual%20Studio%20Code.app/Contents/Resources/app/out/vs/workbench/api/node/extensionHostProcess.js:225:5702)
+    at MessagePortMain.<anonymous> (file:///private/var/folders/1x/3kpj8_nn3pg4ds1q_r8lg55h0000gn/T/AppTranslocation/C0315404-D6E0-4538-A66F-1A14414998EE/d/Visual%20Studio%20Code.app/Contents/Resources/app/out/vs/workbench/api/node/extensionHostProcess.js:225:2249)
+    at MessagePortMain.emit (node:events:524:28)
+    at Object.MessagePortMain._internalPort.emit (node:electron/js2c/utility_init:2:2949)
+Extra context: {
+  "message": "Canceled"
+}

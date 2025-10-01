@@ -1,0 +1,922 @@
+2025-08-26 01:49:39,982 - __main__ - INFO - Running quick pipeline (without VaDE)
+2025-08-26 01:49:39,982 - __main__ - INFO - Starting Enhanced Employee Analytics Pipeline
+2025-08-26 01:49:39,982 - __main__ - INFO - Phase 1: Data Collection & Preprocessing
+2025-08-26 01:49:39,982 - data_prep - INFO - Generating synthetic dataset with 20000 employees
+2025-08-26 01:49:40,884 - data_prep - INFO - Raw dataset saved to data/employee_dataset_raw.csv
+2025-08-26 01:49:40,884 - data_prep - INFO - Preprocessing dataset
+2025-08-26 01:49:41,313 - data_prep - INFO - Processed dataset saved to data/employee_dataset.csv
+2025-08-26 01:49:41,317 - data_prep - INFO - Promotion distribution: {0: 16400, 1: 3600} (rates: {0: 0.82, 1: 0.18})
+2025-08-26 01:49:41,317 - data_prep - INFO - Bonus distribution: {0: 13000, 1: 7000} (rates: {0: 0.65, 1: 0.35})
+2025-08-26 01:49:41,318 - data_prep - INFO - Demotion distribution: {0: 19600, 1: 400} (rates: {0: 0.98, 1: 0.02})
+2025-08-26 01:49:41,318 - data_prep - INFO - Creating EDA visualizations
+2025-08-26 01:49:44,441 - data_prep - INFO - EDA visualizations saved to results/
+2025-08-26 01:49:44,441 - __main__ - INFO - Phase 2a: Enhanced Clustering Analysis
+2025-08-26 01:49:44,441 - clustering_analysis - INFO - Loading data for clustering analysis
+2025-08-26 01:49:44,533 - clustering_analysis - INFO - VaDE embeddings loaded successfully
+2025-08-26 01:49:44,533 - clustering_analysis - INFO - Applying dimensionality reduction techniques
+2025-08-26 01:50:58,382 - clustering_analysis - INFO - Dimensionality reduction completed:
+2025-08-26 01:50:58,382 - clustering_analysis - INFO -   Original: 18 features
+2025-08-26 01:50:58,382 - clustering_analysis - INFO -   PCA: 16 components (0.954 variance)
+2025-08-26 01:50:58,382 - clustering_analysis - INFO -   UMAP: 15 components
+2025-08-26 01:50:58,382 - clustering_analysis - INFO - Finding optimal number of clusters
+2025-08-26 01:51:28,231 - clustering_analysis - INFO - Optimal k (Silhouette): 7
+2025-08-26 01:51:28,231 - clustering_analysis - INFO - Optimal k (Calinski-Harabasz): 10
+2025-08-26 01:51:28,912 - clustering_analysis - INFO - Performing clustering comparison
+2025-08-26 01:51:28,912 - clustering_analysis - INFO - Applying KMeans_5
+2025-08-26 01:51:32,198 - clustering_analysis - INFO -   KMeans_5: 5 clusters, Silhouette: 0.644, Calinski-Harabasz: 44361.0
+2025-08-26 01:51:32,199 - clustering_analysis - INFO - Applying KMeans_6
+2025-08-26 01:51:35,428 - clustering_analysis - INFO -   KMeans_6: 6 clusters, Silhouette: 0.682, Calinski-Harabasz: 50684.9
+2025-08-26 01:51:35,428 - clustering_analysis - INFO - Applying KMeans_7
+2025-08-26 01:51:38,645 - clustering_analysis - INFO -   KMeans_7: 7 clusters, Silhouette: 0.693, Calinski-Harabasz: 65946.4
+2025-08-26 01:51:38,646 - clustering_analysis - INFO - Applying GMM_5
+2025-08-26 01:51:42,227 - clustering_analysis - INFO -   GMM_5: 5 clusters, Silhouette: 0.602, Calinski-Harabasz: 37045.7
+2025-08-26 01:51:42,228 - clustering_analysis - INFO - Applying GMM_6
+2025-08-26 01:51:45,553 - clustering_analysis - INFO -   GMM_6: 6 clusters, Silhouette: 0.681, Calinski-Harabasz: 50497.5
+2025-08-26 01:51:45,553 - clustering_analysis - INFO - Applying Hierarchical_5
+2025-08-26 01:51:56,899 - clustering_analysis - INFO -   Hierarchical_5: 5 clusters, Silhouette: 0.637, Calinski-Harabasz: 42501.5
+2025-08-26 01:51:56,899 - clustering_analysis - INFO - Applying Hierarchical_6
+2025-08-26 01:52:08,707 - clustering_analysis - INFO -   Hierarchical_6: 6 clusters, Silhouette: 0.671, Calinski-Harabasz: 47051.3
+2025-08-26 01:52:08,709 - clustering_analysis - INFO - Applying DBSCAN
+2025-08-26 01:52:13,071 - clustering_analysis - INFO -   DBSCAN: 5 clusters, Silhouette: 0.197, Calinski-Harabasz: 7113.4
+2025-08-26 01:52:13,097 - clustering_analysis - INFO - Creating clustering visualizations
+2025-08-26 01:52:26,552 - clustering_analysis - INFO - Analyzing cluster business value
+2025-08-26 01:52:26,552 - clustering_analysis - INFO - Using KMeans_7 for business analysis
+2025-08-26 01:52:28,553 - clustering_analysis - INFO - Business insights generated and saved to results/cluster_business_insights.json
+2025-08-26 01:52:28,554 - __main__ - ERROR - Pipeline failed: Object of type float32 is not JSON serializable
+2025-08-26 01:58:38,441 - __main__ - INFO - Running quick pipeline (without VaDE)
+2025-08-26 01:58:38,441 - __main__ - INFO - Starting Enhanced Employee Analytics Pipeline
+2025-08-26 01:58:38,441 - __main__ - INFO - Phase 1: Data Collection & Preprocessing
+2025-08-26 01:58:38,441 - data_prep - INFO - Generating synthetic dataset with 20000 employees
+2025-08-26 01:58:39,365 - data_prep - INFO - Raw dataset saved to data/employee_dataset_raw.csv
+2025-08-26 01:58:39,365 - data_prep - INFO - Preprocessing dataset
+2025-08-26 01:58:39,805 - data_prep - INFO - Processed dataset saved to data/employee_dataset.csv
+2025-08-26 01:58:39,807 - data_prep - INFO - Promotion distribution: {0: 16400, 1: 3600} (rates: {0: 0.82, 1: 0.18})
+2025-08-26 01:58:39,807 - data_prep - INFO - Bonus distribution: {0: 13000, 1: 7000} (rates: {0: 0.65, 1: 0.35})
+2025-08-26 01:58:39,808 - data_prep - INFO - Demotion distribution: {0: 19600, 1: 400} (rates: {0: 0.98, 1: 0.02})
+2025-08-26 01:58:39,808 - data_prep - INFO - Creating EDA visualizations
+2025-08-26 01:58:42,867 - data_prep - INFO - EDA visualizations saved to results/
+2025-08-26 01:58:42,867 - __main__ - INFO - Phase 2a: Enhanced Clustering Analysis
+2025-08-26 01:58:42,867 - clustering_analysis - INFO - Loading data for clustering analysis
+2025-08-26 01:58:42,963 - clustering_analysis - INFO - VaDE embeddings loaded successfully
+2025-08-26 01:58:42,963 - clustering_analysis - INFO - Applying dimensionality reduction techniques
+2025-08-26 01:59:59,390 - clustering_analysis - INFO - Dimensionality reduction completed:
+2025-08-26 01:59:59,392 - clustering_analysis - INFO -   Original: 18 features
+2025-08-26 01:59:59,392 - clustering_analysis - INFO -   PCA: 16 components (0.954 variance)
+2025-08-26 01:59:59,392 - clustering_analysis - INFO -   UMAP: 15 components
+2025-08-26 01:59:59,392 - clustering_analysis - INFO - Finding optimal number of clusters
+2025-08-26 02:00:43,075 - clustering_analysis - INFO - Optimal k (Silhouette): 7
+2025-08-26 02:00:43,079 - clustering_analysis - INFO - Optimal k (Calinski-Harabasz): 10
+2025-08-26 02:00:44,512 - clustering_analysis - INFO - Performing clustering comparison
+2025-08-26 02:00:44,513 - clustering_analysis - INFO - Applying KMeans_5
+2025-08-26 02:00:49,490 - clustering_analysis - INFO -   KMeans_5: 5 clusters, Silhouette: 0.644, Calinski-Harabasz: 44361.0
+2025-08-26 02:00:49,491 - clustering_analysis - INFO - Applying KMeans_6
+2025-08-26 02:00:55,069 - clustering_analysis - INFO -   KMeans_6: 6 clusters, Silhouette: 0.682, Calinski-Harabasz: 50684.9
+2025-08-26 02:00:55,071 - clustering_analysis - INFO - Applying KMeans_7
+2025-08-26 02:01:01,064 - clustering_analysis - INFO -   KMeans_7: 7 clusters, Silhouette: 0.693, Calinski-Harabasz: 65946.4
+2025-08-26 02:01:01,065 - clustering_analysis - INFO - Applying GMM_5
+2025-08-26 02:01:05,182 - clustering_analysis - INFO -   GMM_5: 5 clusters, Silhouette: 0.602, Calinski-Harabasz: 37045.7
+2025-08-26 02:01:05,183 - clustering_analysis - INFO - Applying GMM_6
+2025-08-26 02:01:08,949 - clustering_analysis - INFO -   GMM_6: 6 clusters, Silhouette: 0.681, Calinski-Harabasz: 50497.5
+2025-08-26 02:01:08,950 - clustering_analysis - INFO - Applying Hierarchical_5
+2025-08-26 02:01:31,214 - clustering_analysis - INFO -   Hierarchical_5: 5 clusters, Silhouette: 0.637, Calinski-Harabasz: 42501.5
+2025-08-26 02:01:31,215 - clustering_analysis - INFO - Applying Hierarchical_6
+2025-08-26 02:01:42,622 - clustering_analysis - INFO -   Hierarchical_6: 6 clusters, Silhouette: 0.671, Calinski-Harabasz: 47051.3
+2025-08-26 02:01:42,623 - clustering_analysis - INFO - Applying DBSCAN
+2025-08-26 02:01:47,296 - clustering_analysis - INFO -   DBSCAN: 5 clusters, Silhouette: 0.197, Calinski-Harabasz: 7113.4
+2025-08-26 02:01:47,323 - clustering_analysis - INFO - Creating clustering visualizations
+2025-08-26 02:02:01,382 - clustering_analysis - INFO - Analyzing cluster business value
+2025-08-26 02:02:01,382 - clustering_analysis - INFO - Using KMeans_7 for business analysis
+2025-08-26 02:02:03,414 - clustering_analysis - INFO - Business insights generated and saved to results/cluster_business_insights.json
+2025-08-26 02:02:03,429 - clustering_analysis - INFO - Best clustering method: KMeans_7
+2025-08-26 02:02:03,429 - clustering_analysis - INFO - Silhouette score: 0.693
+2025-08-26 02:02:03,429 - clustering_analysis - INFO - Best clustering model and assignments saved
+2025-08-26 02:02:03,429 - __main__ - INFO - Phase 3: Feature Engineering & Integration
+2025-08-26 02:02:03,429 - feature_engineering - INFO - Merging original features with embeddings and clusters
+2025-08-26 02:02:03,491 - feature_engineering - INFO - Enriched dataset shape: (20000, 36)
+2025-08-26 02:02:03,491 - feature_engineering - INFO - Creating engineered features
+2025-08-26 02:02:03,497 - feature_engineering - INFO - Created 15 engineered features
+2025-08-26 02:02:03,919 - feature_engineering - INFO - Enriched dataset saved to data/employee_enriched.csv
+2025-08-26 02:02:03,919 - feature_engineering - INFO - Analyzing feature importance and relationships
+2025-08-26 02:02:10,276 - feature_engineering - INFO - Creating enriched feature correlation analysis
+2025-08-26 02:02:12,103 - feature_engineering - INFO - Found 6 highly correlated feature pairs
+2025-08-26 02:02:12,103 - feature_engineering - INFO - Analyzing cluster characteristics
+2025-08-26 02:02:13,642 - feature_engineering - INFO - Cluster analysis completed and saved to results/
+2025-08-26 02:02:13,643 - __main__ - INFO - Phase 4: Supervised Learning Models
+2025-08-26 02:02:13,648 - supervised_models - INFO - Training supervised models
+2025-08-26 02:02:13,648 - supervised_models - INFO - Loading enriched dataset
+2025-08-26 02:02:13,734 - supervised_models - INFO - Dataset shape: (20000, 40)
+2025-08-26 02:02:13,734 - supervised_models - INFO - Features: 40
+2025-08-26 02:02:13,734 - supervised_models - INFO - Feature columns saved to models/feature_columns.json
+2025-08-26 02:02:13,734 - supervised_models - INFO - Training models for promotion
+2025-08-26 02:02:13,735 - supervised_models - INFO - promotion class distribution: {0: 16400, 1: 3600}
+2025-08-26 02:02:13,746 - supervised_models - INFO - Training XGBoost for promotion
+2025-08-26 02:02:45,602 - supervised_models - INFO - XGBoost best params for promotion: {'learning_rate': 0.1, 'max_depth': 3, 'n_estimators': 200}
+2025-08-26 02:02:45,603 - supervised_models - INFO - Training Neural Network for promotion
+2025-08-26 02:02:46,234 - supervised_models - INFO - NN Epoch 0, Loss: 0.4178
+2025-08-26 02:02:50,721 - supervised_models - INFO - NN Epoch 10, Loss: 0.1949
+2025-08-26 02:02:55,857 - supervised_models - INFO - NN Epoch 20, Loss: 0.1811
+2025-08-26 02:03:00,411 - supervised_models - INFO - NN Epoch 30, Loss: 0.1724
+2025-08-26 02:07:10,699 - supervised_models - INFO - NN Epoch 40, Loss: 0.1651
+2025-08-26 02:07:14,812 - supervised_models - INFO - Training models for bonus
+2025-08-26 02:07:14,822 - supervised_models - INFO - bonus class distribution: {0: 13000, 1: 7000}
+2025-08-26 02:07:14,853 - supervised_models - INFO - Training XGBoost for bonus
+2025-08-26 02:07:40,292 - supervised_models - INFO - XGBoost best params for bonus: {'learning_rate': 0.1, 'max_depth': 3, 'n_estimators': 200}
+2025-08-26 02:07:40,293 - supervised_models - INFO - Training Neural Network for bonus
+2025-08-26 02:07:40,863 - supervised_models - INFO - NN Epoch 0, Loss: 0.3784
+2025-08-26 02:07:45,458 - supervised_models - INFO - NN Epoch 10, Loss: 0.2607
+2025-08-26 02:07:49,926 - supervised_models - INFO - NN Epoch 20, Loss: 0.2531
+2025-08-26 02:07:54,407 - supervised_models - INFO - NN Epoch 30, Loss: 0.2401
+2025-08-26 02:07:58,892 - supervised_models - INFO - NN Epoch 40, Loss: 0.2327
+2025-08-26 02:08:02,944 - supervised_models - INFO - Training models for demotion
+2025-08-26 02:08:02,945 - supervised_models - INFO - demotion class distribution: {0: 19600, 1: 400}
+2025-08-26 02:08:02,970 - supervised_models - INFO - Training XGBoost for demotion
+2025-08-26 02:08:25,696 - supervised_models - INFO - XGBoost best params for demotion: {'learning_rate': 0.1, 'max_depth': 3, 'n_estimators': 100}
+2025-08-26 02:08:25,698 - supervised_models - INFO - Training Neural Network for demotion
+2025-08-26 02:08:26,221 - supervised_models - INFO - NN Epoch 0, Loss: 0.4868
+2025-08-26 02:08:30,715 - supervised_models - INFO - NN Epoch 10, Loss: 0.0755
+2025-08-26 02:08:35,220 - supervised_models - INFO - NN Epoch 20, Loss: 0.0670
+2025-08-26 02:08:39,711 - supervised_models - INFO - NN Epoch 30, Loss: 0.0578
+2025-08-26 02:08:44,222 - supervised_models - INFO - NN Epoch 40, Loss: 0.0527
+2025-08-26 02:08:48,253 - supervised_models - INFO - Model training completed
+2025-08-26 02:08:48,253 - supervised_models - INFO - Evaluating models
+2025-08-26 02:08:48,253 - supervised_models - INFO - Evaluating models for promotion
+2025-08-26 02:08:48,275 - supervised_models - INFO - XGBoost - promotion: Accuracy: 0.925, F1: 0.783, AUC-ROC: 0.971
+2025-08-26 02:08:48,280 - supervised_models - INFO - Neural Network - promotion: Accuracy: 0.914, F1: 0.748, AUC-ROC: 0.962
+2025-08-26 02:08:49,982 - supervised_models - INFO - Evaluating models for bonus
+2025-08-26 02:08:50,000 - supervised_models - INFO - XGBoost - bonus: Accuracy: 0.906, F1: 0.862, AUC-ROC: 0.968
+2025-08-26 02:08:50,005 - supervised_models - INFO - Neural Network - bonus: Accuracy: 0.891, F1: 0.843, AUC-ROC: 0.958
+2025-08-26 02:08:51,685 - supervised_models - INFO - Evaluating models for demotion
+2025-08-26 02:08:51,723 - supervised_models - INFO - XGBoost - demotion: Accuracy: 0.980, F1: 0.000, AUC-ROC: 0.879
+2025-08-26 02:08:51,727 - supervised_models - INFO - Neural Network - demotion: Accuracy: 0.979, F1: 0.000, AUC-ROC: 0.829
+2025-08-26 02:08:53,509 - supervised_models - INFO - Saving results summary
+2025-08-26 02:08:55,157 - supervised_models - INFO - Model evaluation completed and results saved
+2025-08-26 02:08:55,157 - __main__ - INFO - Phase 5: Model Explainability
+2025-08-26 02:08:55,157 - __main__ - WARNING - Explainability analysis failed: 'ExplainabilityAnalyzer' object has no attribute 'analyze_all_models'. Continuing without it.
+2025-08-26 02:08:55,157 - __main__ - INFO - Pipeline completed successfully in 0:10:16.716377
+2025-08-26 02:08:55,157 - __main__ - INFO - Results saved to 'results/' directory
+2025-08-26 02:08:55,157 - __main__ - INFO - Models saved to 'models/' directory
+2025-08-26 02:08:55,157 - __main__ - INFO - Run 'streamlit run src/dashboard.py' to view the dashboard
+2025-08-26 03:00:11,940 - __main__ - INFO - Running full pipeline with all components
+2025-08-26 03:00:11,940 - __main__ - INFO - Starting Enhanced Employee Analytics Pipeline
+2025-08-26 03:00:11,940 - __main__ - INFO - Phase 1: Data Collection & Preprocessing
+2025-08-26 03:00:11,940 - data_prep - INFO - Generating synthetic dataset with 20000 employees
+2025-08-26 03:00:12,892 - data_prep - INFO - Raw dataset saved to data/employee_dataset_raw.csv
+2025-08-26 03:00:12,893 - data_prep - INFO - Preprocessing dataset
+2025-08-26 03:00:13,351 - data_prep - INFO - Processed dataset saved to data/employee_dataset.csv
+2025-08-26 03:00:13,354 - data_prep - INFO - Promotion distribution: {0: 16400, 1: 3600} (rates: {0: 0.82, 1: 0.18})
+2025-08-26 03:00:13,354 - data_prep - INFO - Bonus distribution: {0: 13000, 1: 7000} (rates: {0: 0.65, 1: 0.35})
+2025-08-26 03:00:13,354 - data_prep - INFO - Demotion distribution: {0: 19600, 1: 400} (rates: {0: 0.98, 1: 0.02})
+2025-08-26 03:00:13,355 - data_prep - INFO - Creating EDA visualizations
+2025-08-26 03:00:16,540 - data_prep - INFO - EDA visualizations saved to results/
+2025-08-26 03:00:16,540 - __main__ - INFO - Phase 2a: Enhanced Clustering Analysis
+2025-08-26 03:00:16,540 - clustering_analysis - INFO - Loading data for clustering analysis
+2025-08-26 03:00:16,722 - clustering_analysis - INFO - VaDE embeddings loaded successfully
+2025-08-26 03:00:16,722 - clustering_analysis - INFO - Applying dimensionality reduction techniques
+2025-08-26 03:01:39,908 - clustering_analysis - INFO - Dimensionality reduction completed:
+2025-08-26 03:01:39,909 - clustering_analysis - INFO -   Original: 18 features
+2025-08-26 03:01:39,909 - clustering_analysis - INFO -   PCA: 16 components (0.954 variance)
+2025-08-26 03:01:39,909 - clustering_analysis - INFO -   UMAP: 15 components
+2025-08-26 03:01:39,909 - clustering_analysis - INFO - Finding optimal number of clusters
+2025-08-26 03:02:14,362 - clustering_analysis - INFO - Optimal k (Silhouette): 7
+2025-08-26 03:02:14,364 - clustering_analysis - INFO - Optimal k (Calinski-Harabasz): 10
+2025-08-26 03:02:15,279 - clustering_analysis - INFO - Performing clustering comparison
+2025-08-26 03:02:15,280 - clustering_analysis - INFO - Applying KMeans_5
+2025-08-26 03:02:19,212 - clustering_analysis - INFO -   KMeans_5: 5 clusters, Silhouette: 0.644, Calinski-Harabasz: 44361.0
+2025-08-26 03:02:19,213 - clustering_analysis - INFO - Applying KMeans_6
+2025-08-26 03:02:22,811 - clustering_analysis - INFO -   KMeans_6: 6 clusters, Silhouette: 0.682, Calinski-Harabasz: 50684.9
+2025-08-26 03:02:22,811 - clustering_analysis - INFO - Applying KMeans_7
+2025-08-26 03:02:26,174 - clustering_analysis - INFO -   KMeans_7: 7 clusters, Silhouette: 0.693, Calinski-Harabasz: 65946.4
+2025-08-26 03:02:26,174 - clustering_analysis - INFO - Applying GMM_5
+2025-08-26 03:02:29,632 - clustering_analysis - INFO -   GMM_5: 5 clusters, Silhouette: 0.602, Calinski-Harabasz: 37045.7
+2025-08-26 03:02:29,632 - clustering_analysis - INFO - Applying GMM_6
+2025-08-26 03:02:36,247 - clustering_analysis - INFO -   GMM_6: 6 clusters, Silhouette: 0.681, Calinski-Harabasz: 50497.5
+2025-08-26 03:02:36,247 - clustering_analysis - INFO - Applying Hierarchical_5
+2025-08-26 03:02:48,908 - clustering_analysis - INFO -   Hierarchical_5: 5 clusters, Silhouette: 0.637, Calinski-Harabasz: 42501.5
+2025-08-26 03:02:48,909 - clustering_analysis - INFO - Applying Hierarchical_6
+2025-08-26 03:03:01,713 - clustering_analysis - INFO -   Hierarchical_6: 6 clusters, Silhouette: 0.671, Calinski-Harabasz: 47051.3
+2025-08-26 03:03:01,714 - clustering_analysis - INFO - Applying DBSCAN
+2025-08-26 03:03:06,227 - clustering_analysis - INFO -   DBSCAN: 5 clusters, Silhouette: 0.197, Calinski-Harabasz: 7113.4
+2025-08-26 03:03:06,256 - clustering_analysis - INFO - Creating clustering visualizations
+2025-08-26 03:03:20,090 - clustering_analysis - INFO - Analyzing cluster business value
+2025-08-26 03:03:20,090 - clustering_analysis - INFO - Using KMeans_7 for business analysis
+2025-08-26 03:03:22,112 - clustering_analysis - INFO - Business insights generated and saved to results/cluster_business_insights.json
+2025-08-26 03:03:22,128 - clustering_analysis - INFO - Best clustering method: KMeans_7
+2025-08-26 03:03:22,128 - clustering_analysis - INFO - Silhouette score: 0.693
+2025-08-26 03:03:22,128 - clustering_analysis - INFO - Best clustering model and assignments saved
+2025-08-26 03:03:22,128 - __main__ - INFO - Phase 2b: VaDE Deep Clustering
+2025-08-26 03:03:22,133 - vade_model - INFO - Loading preprocessed data
+2025-08-26 03:03:22,211 - vade_model - INFO - Applying dimensionality reduction (PCA + UMAP)
+2025-08-26 03:03:22,232 - vade_model - INFO - PCA: Reduced from 18 to 16 dimensions
+2025-08-26 03:03:22,232 - vade_model - INFO - PCA explained variance ratio: 0.954
+2025-08-26 03:03:35,932 - vade_model - INFO - UMAP: Further reduced to 15 dimensions
+2025-08-26 03:03:38,215 - vade_model - INFO - Dimensionality reduction visualization saved to results/
+2025-08-26 03:03:38,226 - vade_model - INFO - Training VaDE model for 150 epochs
+2025-08-26 03:03:38,250 - vade_model - INFO - Initializing clusters with K-means
+2025-08-26 03:03:38,626 - vade_model - INFO - Cluster initialization completed
+2025-08-26 03:03:39,268 - vade_model - INFO - Epoch 0, Loss: 8256.9812
+2025-08-26 03:03:49,056 - vade_model - INFO - Epoch 20, Loss: 583.0263
+2025-08-26 03:03:58,490 - vade_model - INFO - Epoch 40, Loss: 511.6951
+2025-08-26 03:04:07,903 - vade_model - INFO - Epoch 60, Loss: 482.1557
+2025-08-26 03:04:17,265 - vade_model - INFO - Epoch 80, Loss: 472.5791
+2025-08-26 03:04:26,657 - vade_model - INFO - Epoch 100, Loss: 457.9351
+2025-08-26 03:04:36,017 - vade_model - INFO - Epoch 120, Loss: 448.4472
+2025-08-26 03:04:46,690 - vade_model - INFO - Epoch 140, Loss: 433.2850
+2025-08-26 03:04:51,108 - vade_model - INFO - VaDE model saved to models/vade_model.pth
+2025-08-26 03:04:51,450 - vade_model - INFO - Generating embeddings and cluster assignments
+2025-08-26 03:04:51,598 - vade_model - INFO - Embeddings saved to data/employee_embeddings.csv
+2025-08-26 03:04:51,598 - vade_model - INFO - Creating cluster visualizations
+2025-08-26 03:05:58,914 - vade_model - INFO - Cluster visualizations saved to results/
+2025-08-26 03:05:58,923 - vade_model - INFO - Running K-means clustering comparison
+2025-08-26 03:06:04,684 - vade_model - INFO - K-means with 3 clusters: Silhouette score = 0.050
+2025-08-26 03:06:09,894 - vade_model - INFO - K-means with 4 clusters: Silhouette score = 0.048
+2025-08-26 03:06:15,350 - vade_model - INFO - K-means with 5 clusters: Silhouette score = 0.048
+2025-08-26 03:06:21,242 - vade_model - INFO - K-means with 6 clusters: Silhouette score = 0.049
+2025-08-26 03:06:26,950 - vade_model - INFO - K-means with 7 clusters: Silhouette score = 0.049
+2025-08-26 03:06:32,162 - vade_model - INFO - K-means with 8 clusters: Silhouette score = 0.049
+2025-08-26 03:06:37,752 - vade_model - INFO - K-means with 9 clusters: Silhouette score = 0.050
+2025-08-26 03:06:37,753 - vade_model - INFO - Best K-means clustering: 3 clusters with silhouette score 0.050
+2025-08-26 03:07:38,336 - __main__ - WARNING - VaDE clustering failed: Can't call numpy() on Tensor that requires grad. Use tensor.detach().numpy() instead.. Continuing with traditional clustering.
+2025-08-26 03:07:38,337 - __main__ - INFO - Phase 3: Feature Engineering & Integration
+2025-08-26 03:07:38,337 - feature_engineering - INFO - Merging original features with embeddings and clusters
+2025-08-26 03:07:38,454 - feature_engineering - INFO - Enriched dataset shape: (20000, 38)
+2025-08-26 03:07:38,454 - feature_engineering - INFO - Creating engineered features
+2025-08-26 03:07:38,465 - feature_engineering - INFO - Created 15 engineered features
+2025-08-26 03:07:38,953 - feature_engineering - INFO - Enriched dataset saved to data/employee_enriched.csv
+2025-08-26 03:07:38,953 - feature_engineering - INFO - Analyzing feature importance and relationships
+2025-08-26 03:07:46,109 - feature_engineering - INFO - Creating enriched feature correlation analysis
+2025-08-26 03:07:48,136 - feature_engineering - INFO - Found 7 highly correlated feature pairs
+2025-08-26 03:07:48,136 - feature_engineering - INFO - Analyzing cluster characteristics
+2025-08-26 03:07:50,047 - feature_engineering - INFO - Cluster analysis completed and saved to results/
+2025-08-26 03:07:50,048 - __main__ - INFO - Phase 4: Supervised Learning Models
+2025-08-26 03:07:50,049 - supervised_models - INFO - Training supervised models
+2025-08-26 03:07:50,049 - supervised_models - INFO - Loading enriched dataset
+2025-08-26 03:07:50,154 - supervised_models - INFO - Dataset shape: (20000, 42)
+2025-08-26 03:07:50,154 - supervised_models - INFO - Features: 42
+2025-08-26 03:07:50,154 - supervised_models - INFO - Feature columns saved to models/feature_columns.json
+2025-08-26 03:07:50,154 - supervised_models - INFO - Training models for promotion
+2025-08-26 03:07:50,155 - supervised_models - INFO - promotion class distribution: {0: 16400, 1: 3600}
+2025-08-26 03:07:50,171 - supervised_models - INFO - Training XGBoost for promotion
+2025-08-26 03:08:25,999 - supervised_models - INFO - XGBoost best params for promotion: {'learning_rate': 0.1, 'max_depth': 3, 'n_estimators': 200}
+2025-08-26 03:08:26,000 - supervised_models - INFO - Training Neural Network for promotion
+2025-08-26 03:08:26,576 - supervised_models - INFO - NN Epoch 0, Loss: 0.4286
+2025-08-26 03:08:30,945 - supervised_models - INFO - NN Epoch 10, Loss: 0.1942
+2025-08-26 03:08:35,275 - supervised_models - INFO - NN Epoch 20, Loss: 0.1793
+2025-08-26 03:08:39,663 - supervised_models - INFO - NN Epoch 30, Loss: 0.1685
+2025-08-26 03:08:43,963 - supervised_models - INFO - NN Epoch 40, Loss: 0.1629
+2025-08-26 03:08:47,850 - supervised_models - INFO - Training models for bonus
+2025-08-26 03:08:47,860 - supervised_models - INFO - bonus class distribution: {0: 13000, 1: 7000}
+2025-08-26 03:08:47,901 - supervised_models - INFO - Training XGBoost for bonus
+2025-08-26 03:09:19,585 - supervised_models - INFO - XGBoost best params for bonus: {'learning_rate': 0.1, 'max_depth': 3, 'n_estimators': 200}
+2025-08-26 03:09:19,586 - supervised_models - INFO - Training Neural Network for bonus
+2025-08-26 03:09:20,100 - supervised_models - INFO - NN Epoch 0, Loss: 0.3823
+2025-08-26 03:09:24,379 - supervised_models - INFO - NN Epoch 10, Loss: 0.2599
+2025-08-26 03:09:28,678 - supervised_models - INFO - NN Epoch 20, Loss: 0.2427
+2025-08-26 03:09:32,953 - supervised_models - INFO - NN Epoch 30, Loss: 0.2314
+2025-08-26 03:09:37,253 - supervised_models - INFO - NN Epoch 40, Loss: 0.2257
+2025-08-26 03:09:41,125 - supervised_models - INFO - Training models for demotion
+2025-08-26 03:09:41,126 - supervised_models - INFO - demotion class distribution: {0: 19600, 1: 400}
+2025-08-26 03:09:41,144 - supervised_models - INFO - Training XGBoost for demotion
+2025-08-26 03:10:07,121 - supervised_models - INFO - XGBoost best params for demotion: {'learning_rate': 0.1, 'max_depth': 3, 'n_estimators': 100}
+2025-08-26 03:10:07,122 - supervised_models - INFO - Training Neural Network for demotion
+2025-08-26 03:10:07,638 - supervised_models - INFO - NN Epoch 0, Loss: 0.5380
+2025-08-26 03:10:11,927 - supervised_models - INFO - NN Epoch 10, Loss: 0.0763
+2025-08-26 03:10:16,215 - supervised_models - INFO - NN Epoch 20, Loss: 0.0647
+2025-08-26 03:10:20,511 - supervised_models - INFO - NN Epoch 30, Loss: 0.0570
+2025-08-26 03:10:24,801 - supervised_models - INFO - NN Epoch 40, Loss: 0.0507
+2025-08-26 03:10:28,666 - supervised_models - INFO - Model training completed
+2025-08-26 03:10:28,667 - supervised_models - INFO - Evaluating models
+2025-08-26 03:10:28,667 - supervised_models - INFO - Evaluating models for promotion
+2025-08-26 03:10:28,686 - supervised_models - INFO - XGBoost - promotion: Accuracy: 0.925, F1: 0.785, AUC-ROC: 0.971
+2025-08-26 03:10:28,691 - supervised_models - INFO - Neural Network - promotion: Accuracy: 0.914, F1: 0.753, AUC-ROC: 0.960
+2025-08-26 03:10:30,483 - supervised_models - INFO - Evaluating models for bonus
+2025-08-26 03:10:30,499 - supervised_models - INFO - XGBoost - bonus: Accuracy: 0.903, F1: 0.858, AUC-ROC: 0.967
+2025-08-26 03:10:30,504 - supervised_models - INFO - Neural Network - bonus: Accuracy: 0.888, F1: 0.843, AUC-ROC: 0.959
+2025-08-26 03:10:32,143 - supervised_models - INFO - Evaluating models for demotion
+2025-08-26 03:10:32,156 - supervised_models - INFO - XGBoost - demotion: Accuracy: 0.980, F1: 0.000, AUC-ROC: 0.882
+2025-08-26 03:10:32,160 - supervised_models - INFO - Neural Network - demotion: Accuracy: 0.977, F1: 0.061, AUC-ROC: 0.837
+2025-08-26 03:10:33,837 - supervised_models - INFO - Saving results summary
+2025-08-26 03:10:34,892 - supervised_models - INFO - Model evaluation completed and results saved
+2025-08-26 03:10:34,892 - __main__ - INFO - Phase 5: Model Explainability
+2025-08-26 03:10:34,892 - explainability - INFO - Loading models and data for explainability analysis
+2025-08-26 03:10:35,032 - explainability - INFO - Models and data loaded successfully
+2025-08-26 03:10:35,032 - explainability - INFO - Generating model explanations
+2025-08-26 03:10:35,032 - explainability - INFO - Loading models and data for explainability analysis
+2025-08-26 03:10:35,140 - explainability - INFO - Models and data loaded successfully
+2025-08-26 03:10:35,141 - explainability - INFO - Generating explanations for promotion
+2025-08-26 03:10:35,141 - explainability - INFO - Generating SHAP explanations for promotion
+2025-08-26 03:10:36,536 - explainability - INFO - Skipping waterfall plot for promotion (large dataset optimization)
+2025-08-26 03:10:36,556 - explainability - INFO - Generating LIME explanations for promotion
+2025-08-26 03:10:36,689 - explainability - WARNING - LIME explanations failed for promotion: training data did not have the following fields: age, salary, performance_score, years_at_company, internal_email_response_time, collaboration_tool_activity, meeting_participation_score, task_resolution_time, code_commits, client_satisfaction_score, error_defect_rate, training_hours_completed, skill_acquisition_rate, mentorship_participation, pto_sick_leave_usage, employee_survey_score, gender_encoded, department_encoded, embedding_0, embedding_1, embedding_2, embedding_3, embedding_4, embedding_5, embedding_6, embedding_7, embedding_8, embedding_9, embedding_10, embedding_11, cluster_id, performance_salary_ratio, experience_performance, productivity_score, engagement_score, communication_efficiency, work_life_balance, performance_score_cluster_mean, salary_cluster_mean, years_at_company_cluster_mean, performance_vs_cluster, salary_vs_cluster
+2025-08-26 03:10:36,689 - explainability - INFO - Continuing with SHAP explanations only
+2025-08-26 03:10:36,690 - explainability - INFO - Generating explanations for bonus
+2025-08-26 03:10:36,690 - explainability - INFO - Generating SHAP explanations for bonus
+2025-08-26 03:10:37,923 - explainability - INFO - Skipping waterfall plot for bonus (large dataset optimization)
+2025-08-26 03:10:37,947 - explainability - INFO - Generating LIME explanations for bonus
+2025-08-26 03:10:38,074 - explainability - WARNING - LIME explanations failed for bonus: training data did not have the following fields: age, salary, performance_score, years_at_company, internal_email_response_time, collaboration_tool_activity, meeting_participation_score, task_resolution_time, code_commits, client_satisfaction_score, error_defect_rate, training_hours_completed, skill_acquisition_rate, mentorship_participation, pto_sick_leave_usage, employee_survey_score, gender_encoded, department_encoded, embedding_0, embedding_1, embedding_2, embedding_3, embedding_4, embedding_5, embedding_6, embedding_7, embedding_8, embedding_9, embedding_10, embedding_11, cluster_id, performance_salary_ratio, experience_performance, productivity_score, engagement_score, communication_efficiency, work_life_balance, performance_score_cluster_mean, salary_cluster_mean, years_at_company_cluster_mean, performance_vs_cluster, salary_vs_cluster
+2025-08-26 03:10:38,074 - explainability - INFO - Continuing with SHAP explanations only
+2025-08-26 03:10:38,075 - explainability - INFO - Generating explanations for demotion
+2025-08-26 03:10:38,075 - explainability - INFO - Generating SHAP explanations for demotion
+2025-08-26 03:10:39,249 - explainability - INFO - Skipping waterfall plot for demotion (large dataset optimization)
+2025-08-26 03:10:39,271 - explainability - INFO - Generating LIME explanations for demotion
+2025-08-26 03:10:39,411 - explainability - WARNING - LIME explanations failed for demotion: training data did not have the following fields: age, salary, performance_score, years_at_company, internal_email_response_time, collaboration_tool_activity, meeting_participation_score, task_resolution_time, code_commits, client_satisfaction_score, error_defect_rate, training_hours_completed, skill_acquisition_rate, mentorship_participation, pto_sick_leave_usage, employee_survey_score, gender_encoded, department_encoded, embedding_0, embedding_1, embedding_2, embedding_3, embedding_4, embedding_5, embedding_6, embedding_7, embedding_8, embedding_9, embedding_10, embedding_11, cluster_id, performance_salary_ratio, experience_performance, productivity_score, engagement_score, communication_efficiency, work_life_balance, performance_score_cluster_mean, salary_cluster_mean, years_at_company_cluster_mean, performance_vs_cluster, salary_vs_cluster
+2025-08-26 03:10:39,411 - explainability - INFO - Continuing with SHAP explanations only
+2025-08-26 03:10:39,411 - explainability - INFO - Creating explainability dashboard data
+2025-08-26 03:10:39,416 - explainability - INFO - Processed SHAP data for promotion: 42 features
+2025-08-26 03:10:39,421 - explainability - INFO - Processed SHAP data for bonus: 42 features
+2025-08-26 03:10:39,425 - explainability - INFO - Processed SHAP data for demotion: 42 features
+2025-08-26 03:10:39,426 - explainability - INFO - Saved explainability summary to results/explainability_summary.json
+2025-08-26 03:10:40,289 - explainability - INFO - Created feature importance comparison visualization
+2025-08-26 03:10:40,289 - explainability - INFO - Explainability dashboard data created
+2025-08-26 03:10:40,289 - explainability - INFO - Explainability analysis completed
+2025-08-26 03:10:40,290 - __main__ - INFO - Pipeline completed successfully in 0:10:28.349527
+2025-08-26 03:10:40,290 - __main__ - INFO - Results saved to 'results/' directory
+2025-08-26 03:10:40,290 - __main__ - INFO - Models saved to 'models/' directory
+2025-08-26 03:10:40,290 - __main__ - INFO - Run 'streamlit run src/dashboard.py' to view the dashboard
+2025-08-26 04:21:44,081 - __main__ - INFO - Running full pipeline with all components
+2025-08-26 04:21:44,081 - __main__ - INFO - Starting Enhanced Employee Analytics Pipeline
+2025-08-26 04:21:44,081 - __main__ - INFO - Phase 1: Data Collection & Preprocessing
+2025-08-26 04:21:44,081 - data_prep - INFO - Generating synthetic dataset with 20000 employees
+2025-08-26 04:21:45,056 - data_prep - INFO - Raw dataset saved to data/employee_dataset_raw.csv
+2025-08-26 04:21:45,056 - data_prep - INFO - Preprocessing dataset
+2025-08-26 04:21:45,501 - data_prep - INFO - Processed dataset saved to data/employee_dataset.csv
+2025-08-26 04:21:45,504 - data_prep - INFO - Promotion distribution: {0: 16400, 1: 3600} (rates: {0: 0.82, 1: 0.18})
+2025-08-26 04:21:45,504 - data_prep - INFO - Bonus distribution: {0: 13000, 1: 7000} (rates: {0: 0.65, 1: 0.35})
+2025-08-26 04:21:45,504 - data_prep - INFO - Demotion distribution: {0: 19600, 1: 400} (rates: {0: 0.98, 1: 0.02})
+2025-08-26 04:21:45,504 - data_prep - INFO - Creating EDA visualizations
+2025-08-26 04:21:48,833 - data_prep - INFO - EDA visualizations saved to results/
+2025-08-26 04:21:48,833 - __main__ - INFO - Phase 2a: Enhanced Clustering Analysis
+2025-08-26 04:21:48,833 - clustering_analysis - INFO - Loading data for clustering analysis
+2025-08-26 04:21:48,941 - clustering_analysis - INFO - VaDE embeddings loaded successfully
+2025-08-26 04:21:48,941 - clustering_analysis - INFO - Applying dimensionality reduction techniques
+2025-08-26 04:23:07,470 - clustering_analysis - INFO - Dimensionality reduction completed:
+2025-08-26 04:23:07,471 - clustering_analysis - INFO -   Original: 18 features
+2025-08-26 04:23:07,471 - clustering_analysis - INFO -   PCA: 16 components (0.954 variance)
+2025-08-26 04:23:07,471 - clustering_analysis - INFO -   UMAP: 15 components
+2025-08-26 04:23:07,471 - clustering_analysis - INFO - Finding optimal number of clusters
+2025-08-26 04:23:40,720 - clustering_analysis - INFO - Optimal k (Silhouette): 7
+2025-08-26 04:23:40,721 - clustering_analysis - INFO - Optimal k (Calinski-Harabasz): 10
+2025-08-26 04:23:41,436 - clustering_analysis - INFO - Performing clustering comparison
+2025-08-26 04:23:41,436 - clustering_analysis - INFO - Applying KMeans_5
+2025-08-26 04:23:44,816 - clustering_analysis - INFO -   KMeans_5: 5 clusters, Silhouette: 0.644, Calinski-Harabasz: 44361.0
+2025-08-26 04:23:44,817 - clustering_analysis - INFO - Applying KMeans_6
+2025-08-26 04:23:48,406 - clustering_analysis - INFO -   KMeans_6: 6 clusters, Silhouette: 0.682, Calinski-Harabasz: 50684.9
+2025-08-26 04:23:48,407 - clustering_analysis - INFO - Applying KMeans_7
+2025-08-26 04:23:51,866 - clustering_analysis - INFO -   KMeans_7: 7 clusters, Silhouette: 0.693, Calinski-Harabasz: 65946.4
+2025-08-26 04:23:51,866 - clustering_analysis - INFO - Applying GMM_5
+2025-08-26 04:23:55,299 - clustering_analysis - INFO -   GMM_5: 5 clusters, Silhouette: 0.602, Calinski-Harabasz: 37045.7
+2025-08-26 04:23:55,299 - clustering_analysis - INFO - Applying GMM_6
+2025-08-26 04:23:58,816 - clustering_analysis - INFO -   GMM_6: 6 clusters, Silhouette: 0.681, Calinski-Harabasz: 50497.5
+2025-08-26 04:23:58,816 - clustering_analysis - INFO - Applying Hierarchical_5
+2025-08-26 04:24:11,927 - clustering_analysis - INFO -   Hierarchical_5: 5 clusters, Silhouette: 0.637, Calinski-Harabasz: 42501.5
+2025-08-26 04:24:11,929 - clustering_analysis - INFO - Applying Hierarchical_6
+2025-08-26 04:24:24,263 - clustering_analysis - INFO -   Hierarchical_6: 6 clusters, Silhouette: 0.671, Calinski-Harabasz: 47051.3
+2025-08-26 04:24:24,264 - clustering_analysis - INFO - Applying DBSCAN
+2025-08-26 04:24:29,008 - clustering_analysis - INFO -   DBSCAN: 5 clusters, Silhouette: 0.197, Calinski-Harabasz: 7113.4
+2025-08-26 04:24:29,038 - clustering_analysis - WARNING -   VaDE: Only 1 cluster found - clustering may have failed
+2025-08-26 04:24:29,039 - clustering_analysis - INFO - Creating clustering visualizations
+2025-08-26 04:24:42,550 - clustering_analysis - INFO - Analyzing cluster business value
+2025-08-26 04:24:42,550 - clustering_analysis - INFO - Using KMeans_7 for business analysis
+2025-08-26 04:24:45,258 - clustering_analysis - INFO - Business insights generated and saved to results/cluster_business_insights.json
+2025-08-26 04:24:45,275 - clustering_analysis - INFO - Best clustering method: KMeans_7
+2025-08-26 04:24:45,275 - clustering_analysis - INFO - Silhouette score: 0.693
+2025-08-26 04:24:45,275 - clustering_analysis - INFO - Best clustering model and assignments saved
+2025-08-26 04:24:45,276 - __main__ - INFO - Phase 2b: VaDE Deep Clustering
+2025-08-26 04:24:45,280 - vade_model - INFO - Loading preprocessed data
+2025-08-26 04:24:45,379 - vade_model - INFO - Applying dimensionality reduction (PCA + UMAP)
+2025-08-26 04:24:45,404 - vade_model - INFO - PCA: Reduced from 18 to 16 dimensions
+2025-08-26 04:24:45,404 - vade_model - INFO - PCA explained variance ratio: 0.954
+2025-08-26 04:24:59,851 - vade_model - INFO - UMAP: Further reduced to 15 dimensions
+2025-08-26 04:25:02,178 - vade_model - INFO - Dimensionality reduction visualization saved to results/
+2025-08-26 04:25:02,191 - vade_model - INFO - Training VaDE model for 200 epochs
+2025-08-26 04:25:02,209 - vade_model - INFO - Initializing clusters with improved K-means strategy
+2025-08-26 04:25:02,209 - vade_model - INFO - Pre-training autoencoder...
+2025-08-26 04:25:02,728 - vade_model - INFO - Pre-training Epoch 0, Loss: 2.6209
+2025-08-26 04:25:06,737 - vade_model - INFO - Pre-training Epoch 10, Loss: 0.1252
+2025-08-26 04:25:10,854 - vade_model - INFO - Pre-training Epoch 20, Loss: 0.0890
+2025-08-26 04:25:14,565 - vade_model - INFO - Pre-training Epoch 30, Loss: 0.0731
+2025-08-26 04:25:18,380 - vade_model - INFO - Pre-training Epoch 40, Loss: 0.0764
+2025-08-26 04:25:21,889 - vade_model - INFO - Autoencoder pre-training completed
+2025-08-26 04:25:25,106 - vade_model - INFO - Best K-means inertia: 9100.2520
+2025-08-26 04:25:25,109 - vade_model - INFO - Enhanced cluster initialization completed
+2025-08-26 04:25:25,736 - vade_model - INFO - Epoch 0, Loss: -70.3421, Active Clusters: 2
+2025-08-26 04:25:36,515 - vade_model - INFO - Epoch 20, Loss: -2093.4991, Active Clusters: 2
+2025-08-26 04:25:47,152 - vade_model - INFO - Epoch 40, Loss: -2244.0674, Active Clusters: 2
+2025-08-26 04:25:58,234 - vade_model - INFO - Epoch 60, Loss: -2387.2682, Active Clusters: 2
+2025-08-26 04:26:09,251 - vade_model - INFO - Epoch 80, Loss: -2524.8423, Active Clusters: 2
+2025-08-26 04:26:20,983 - vade_model - INFO - Epoch 100, Loss: -2654.5902, Active Clusters: 2
+2025-08-26 04:26:32,037 - vade_model - INFO - Epoch 120, Loss: -2784.6176, Active Clusters: 2
+2025-08-26 04:26:43,184 - vade_model - INFO - Epoch 140, Loss: -2912.0747, Active Clusters: 2
+2025-08-26 04:26:55,188 - vade_model - INFO - Epoch 160, Loss: -3036.9997, Active Clusters: 2
+2025-08-26 04:27:07,501 - vade_model - INFO - Epoch 180, Loss: -3157.7330, Active Clusters: 2
+2025-08-26 04:27:17,724 - vade_model - INFO - VaDE model saved to models/vade_model.pth
+2025-08-26 04:27:18,397 - vade_model - INFO - Final model has 2 active clusters
+2025-08-26 04:27:18,397 - vade_model - INFO - Generating embeddings and cluster assignments
+2025-08-26 04:27:18,595 - vade_model - INFO - Embeddings saved to data/employee_embeddings.csv
+2025-08-26 04:27:18,595 - vade_model - INFO - Creating cluster visualizations
+2025-08-26 04:29:09,583 - vade_model - INFO - Cluster visualizations saved to results/
+2025-08-26 04:29:09,612 - vade_model - INFO - Running K-means clustering comparison
+2025-08-26 04:29:14,298 - vade_model - INFO - K-means with 3 clusters: Silhouette score = 0.394
+2025-08-26 04:29:19,116 - vade_model - INFO - K-means with 4 clusters: Silhouette score = 0.119
+2025-08-26 04:29:24,135 - vade_model - INFO - K-means with 5 clusters: Silhouette score = 0.110
+2025-08-26 04:29:28,924 - vade_model - INFO - K-means with 6 clusters: Silhouette score = 0.099
+2025-08-26 04:29:33,660 - vade_model - INFO - K-means with 7 clusters: Silhouette score = 0.093
+2025-08-26 04:29:38,615 - vade_model - INFO - K-means with 8 clusters: Silhouette score = 0.089
+2025-08-26 04:29:43,460 - vade_model - INFO - K-means with 9 clusters: Silhouette score = 0.086
+2025-08-26 04:29:43,460 - vade_model - INFO - Best K-means clustering: 3 clusters with silhouette score 0.394
+2025-08-26 04:31:27,404 - __main__ - WARNING - VaDE clustering failed: Can't call numpy() on Tensor that requires grad. Use tensor.detach().numpy() instead.. Continuing with traditional clustering.
+2025-08-26 04:31:27,406 - __main__ - INFO - Phase 3: Feature Engineering & Integration
+2025-08-26 04:31:27,406 - feature_engineering - INFO - Merging original features with embeddings and clusters
+2025-08-26 04:31:27,515 - feature_engineering - INFO - Enriched dataset shape: (5859, 41)
+2025-08-26 04:31:27,515 - feature_engineering - INFO - Creating engineered features
+2025-08-26 04:31:27,524 - feature_engineering - INFO - Created 15 engineered features
+2025-08-26 04:31:27,710 - feature_engineering - INFO - Enriched dataset saved to data/employee_enriched.csv
+2025-08-26 04:31:27,711 - feature_engineering - INFO - Analyzing feature importance and relationships
+2025-08-26 04:31:31,696 - feature_engineering - INFO - Creating enriched feature correlation analysis
+2025-08-26 04:31:34,274 - feature_engineering - INFO - Found 103 highly correlated feature pairs
+2025-08-26 04:31:34,275 - feature_engineering - INFO - Analyzing cluster characteristics
+2025-08-26 04:31:36,310 - feature_engineering - INFO - Cluster analysis completed and saved to results/
+2025-08-26 04:31:36,315 - __main__ - INFO - Phase 4: Supervised Learning Models
+2025-08-26 04:31:36,317 - supervised_models - INFO - Training supervised models
+2025-08-26 04:31:36,317 - supervised_models - INFO - Loading enriched dataset
+2025-08-26 04:31:36,362 - supervised_models - INFO - Dataset shape: (5859, 45)
+2025-08-26 04:31:36,362 - supervised_models - INFO - Features: 45
+2025-08-26 04:31:36,362 - supervised_models - INFO - Feature columns saved to models/feature_columns.json
+2025-08-26 04:31:36,362 - supervised_models - INFO - Training models for promotion
+2025-08-26 04:31:36,363 - supervised_models - INFO - promotion class distribution: {0: 4824, 1: 1035}
+2025-08-26 04:31:36,380 - supervised_models - INFO - Training XGBoost for promotion
+2025-08-26 04:32:06,554 - supervised_models - INFO - XGBoost best params for promotion: {'learning_rate': 0.1, 'max_depth': 3, 'n_estimators': 100}
+2025-08-26 04:32:06,554 - supervised_models - INFO - Training Neural Network for promotion
+2025-08-26 04:32:06,978 - supervised_models - INFO - NN Epoch 0, Loss: 0.5384
+2025-08-26 04:32:09,961 - supervised_models - INFO - NN Epoch 10, Loss: 0.2168
+2025-08-26 04:32:13,604 - supervised_models - INFO - NN Epoch 20, Loss: 0.1959
+2025-08-26 04:32:17,047 - supervised_models - INFO - NN Epoch 30, Loss: 0.1773
+2025-08-26 04:32:20,661 - supervised_models - INFO - NN Epoch 40, Loss: 0.1610
+2025-08-26 04:32:23,996 - supervised_models - INFO - Training models for bonus
+2025-08-26 04:32:24,003 - supervised_models - INFO - bonus class distribution: {0: 3827, 1: 2032}
+2025-08-26 04:32:24,024 - supervised_models - INFO - Training XGBoost for bonus
+2025-08-26 04:32:44,971 - supervised_models - INFO - XGBoost best params for bonus: {'learning_rate': 0.1, 'max_depth': 3, 'n_estimators': 100}
+2025-08-26 04:32:44,972 - supervised_models - INFO - Training Neural Network for bonus
+2025-08-26 04:32:45,238 - supervised_models - INFO - NN Epoch 0, Loss: 0.5354
+2025-08-26 04:32:48,604 - supervised_models - INFO - NN Epoch 10, Loss: 0.2656
+2025-08-26 04:32:52,162 - supervised_models - INFO - NN Epoch 20, Loss: 0.2369
+2025-08-26 04:32:55,562 - supervised_models - INFO - NN Epoch 30, Loss: 0.2172
+2025-08-26 04:32:59,147 - supervised_models - INFO - NN Epoch 40, Loss: 0.2034
+2025-08-26 04:33:02,528 - supervised_models - INFO - Training models for demotion
+2025-08-26 04:33:02,531 - supervised_models - INFO - demotion class distribution: {0: 5739, 1: 120}
+2025-08-26 04:33:02,545 - supervised_models - INFO - Training XGBoost for demotion
+2025-08-26 04:33:31,461 - supervised_models - INFO - XGBoost best params for demotion: {'learning_rate': 0.1, 'max_depth': 6, 'n_estimators': 100}
+2025-08-26 04:33:31,462 - supervised_models - INFO - Training Neural Network for demotion
+2025-08-26 04:33:31,773 - supervised_models - INFO - NN Epoch 0, Loss: 0.7326
+2025-08-26 04:33:35,575 - supervised_models - INFO - NN Epoch 10, Loss: 0.0877
+2025-08-26 04:33:39,131 - supervised_models - INFO - NN Epoch 20, Loss: 0.0644
+2025-08-26 04:33:43,369 - supervised_models - INFO - NN Epoch 30, Loss: 0.0584
+2025-08-26 04:33:46,730 - supervised_models - INFO - NN Epoch 40, Loss: 0.0423
+2025-08-26 04:33:50,030 - supervised_models - INFO - Model training completed
+2025-08-26 04:33:50,032 - supervised_models - INFO - Evaluating models
+2025-08-26 04:33:50,032 - supervised_models - INFO - Evaluating models for promotion
+2025-08-26 04:33:50,073 - supervised_models - INFO - XGBoost - promotion: Accuracy: 0.919, F1: 0.749, AUC-ROC: 0.965
+2025-08-26 04:33:50,077 - supervised_models - INFO - Neural Network - promotion: Accuracy: 0.913, F1: 0.737, AUC-ROC: 0.950
+2025-08-26 04:33:52,635 - supervised_models - INFO - Evaluating models for bonus
+2025-08-26 04:33:52,647 - supervised_models - INFO - XGBoost - bonus: Accuracy: 0.891, F1: 0.840, AUC-ROC: 0.959
+2025-08-26 04:33:52,652 - supervised_models - INFO - Neural Network - bonus: Accuracy: 0.871, F1: 0.811, AUC-ROC: 0.939
+2025-08-26 04:33:55,150 - supervised_models - INFO - Evaluating models for demotion
+2025-08-26 04:33:55,194 - supervised_models - INFO - XGBoost - demotion: Accuracy: 0.980, F1: 0.080, AUC-ROC: 0.863
+2025-08-26 04:33:55,198 - supervised_models - INFO - Neural Network - demotion: Accuracy: 0.978, F1: 0.000, AUC-ROC: 0.759
+2025-08-26 04:33:57,656 - supervised_models - INFO - Saving results summary
+2025-08-26 04:33:59,576 - supervised_models - INFO - Model evaluation completed and results saved
+2025-08-26 04:33:59,577 - __main__ - INFO - Phase 5: Model Explainability
+2025-08-26 04:33:59,577 - explainability - INFO - Loading models and data for explainability analysis
+2025-08-26 04:33:59,680 - explainability - INFO - Models and data loaded successfully
+2025-08-26 04:33:59,680 - explainability - INFO - Generating model explanations
+2025-08-26 04:33:59,680 - explainability - INFO - Loading models and data for explainability analysis
+2025-08-26 04:33:59,745 - explainability - INFO - Models and data loaded successfully
+2025-08-26 04:33:59,746 - explainability - INFO - Generating explanations for promotion
+2025-08-26 04:33:59,746 - explainability - INFO - Generating SHAP explanations for promotion
+2025-08-26 04:34:01,847 - explainability - INFO - Skipping waterfall plot for promotion (large dataset optimization)
+2025-08-26 04:34:01,883 - explainability - INFO - Generating LIME explanations for promotion
+2025-08-26 04:34:02,148 - explainability - WARNING - LIME explanations failed for promotion: training data did not have the following fields: age, salary, performance_score, years_at_company, internal_email_response_time, collaboration_tool_activity, meeting_participation_score, task_resolution_time, code_commits, client_satisfaction_score, error_defect_rate, training_hours_completed, skill_acquisition_rate, mentorship_participation, pto_sick_leave_usage, employee_survey_score, gender_encoded, department_encoded, embedding_0, embedding_1, embedding_2, embedding_3, embedding_4, embedding_5, embedding_6, embedding_7, embedding_8, embedding_9, embedding_10, embedding_11, embedding_12, embedding_13, embedding_14, cluster_id, performance_salary_ratio, experience_performance, productivity_score, engagement_score, communication_efficiency, work_life_balance, performance_score_cluster_mean, salary_cluster_mean, years_at_company_cluster_mean, performance_vs_cluster, salary_vs_cluster
+2025-08-26 04:34:02,148 - explainability - INFO - Continuing with SHAP explanations only
+2025-08-26 04:34:02,149 - explainability - INFO - Generating explanations for bonus
+2025-08-26 04:34:02,149 - explainability - INFO - Generating SHAP explanations for bonus
+2025-08-26 04:34:03,678 - explainability - INFO - Skipping waterfall plot for bonus (large dataset optimization)
+2025-08-26 04:34:03,706 - explainability - INFO - Generating LIME explanations for bonus
+2025-08-26 04:34:03,930 - explainability - WARNING - LIME explanations failed for bonus: training data did not have the following fields: age, salary, performance_score, years_at_company, internal_email_response_time, collaboration_tool_activity, meeting_participation_score, task_resolution_time, code_commits, client_satisfaction_score, error_defect_rate, training_hours_completed, skill_acquisition_rate, mentorship_participation, pto_sick_leave_usage, employee_survey_score, gender_encoded, department_encoded, embedding_0, embedding_1, embedding_2, embedding_3, embedding_4, embedding_5, embedding_6, embedding_7, embedding_8, embedding_9, embedding_10, embedding_11, embedding_12, embedding_13, embedding_14, cluster_id, performance_salary_ratio, experience_performance, productivity_score, engagement_score, communication_efficiency, work_life_balance, performance_score_cluster_mean, salary_cluster_mean, years_at_company_cluster_mean, performance_vs_cluster, salary_vs_cluster
+2025-08-26 04:34:03,930 - explainability - INFO - Continuing with SHAP explanations only
+2025-08-26 04:34:03,930 - explainability - INFO - Generating explanations for demotion
+2025-08-26 04:34:03,930 - explainability - INFO - Generating SHAP explanations for demotion
+2025-08-26 04:34:05,485 - explainability - INFO - Skipping waterfall plot for demotion (large dataset optimization)
+2025-08-26 04:34:05,514 - explainability - INFO - Generating LIME explanations for demotion
+2025-08-26 04:34:05,726 - explainability - WARNING - LIME explanations failed for demotion: training data did not have the following fields: age, salary, performance_score, years_at_company, internal_email_response_time, collaboration_tool_activity, meeting_participation_score, task_resolution_time, code_commits, client_satisfaction_score, error_defect_rate, training_hours_completed, skill_acquisition_rate, mentorship_participation, pto_sick_leave_usage, employee_survey_score, gender_encoded, department_encoded, embedding_0, embedding_1, embedding_2, embedding_3, embedding_4, embedding_5, embedding_6, embedding_7, embedding_8, embedding_9, embedding_10, embedding_11, embedding_12, embedding_13, embedding_14, cluster_id, performance_salary_ratio, experience_performance, productivity_score, engagement_score, communication_efficiency, work_life_balance, performance_score_cluster_mean, salary_cluster_mean, years_at_company_cluster_mean, performance_vs_cluster, salary_vs_cluster
+2025-08-26 04:34:05,727 - explainability - INFO - Continuing with SHAP explanations only
+2025-08-26 04:34:05,727 - explainability - INFO - Creating explainability dashboard data
+2025-08-26 04:34:05,734 - explainability - INFO - Processed SHAP data for promotion: 45 features
+2025-08-26 04:34:05,740 - explainability - INFO - Processed SHAP data for bonus: 45 features
+2025-08-26 04:34:05,745 - explainability - INFO - Processed SHAP data for demotion: 45 features
+2025-08-26 04:34:05,747 - explainability - INFO - Saved explainability summary to results/explainability_summary.json
+2025-08-26 04:34:07,452 - explainability - INFO - Created feature importance comparison visualization
+2025-08-26 04:34:07,452 - explainability - INFO - Explainability dashboard data created
+2025-08-26 04:34:07,452 - explainability - INFO - Explainability analysis completed
+2025-08-26 04:34:07,452 - __main__ - INFO - Pipeline completed successfully in 0:12:23.370873
+2025-08-26 04:34:07,452 - __main__ - INFO - Results saved to 'results/' directory
+2025-08-26 04:34:07,452 - __main__ - INFO - Models saved to 'models/' directory
+2025-08-26 04:34:07,452 - __main__ - INFO - Run 'streamlit run src/dashboard.py' to view the dashboard
+2025-08-31 01:56:31,704 - __main__ - INFO - Running full pipeline with all components
+2025-08-31 01:56:31,704 - __main__ - INFO - Starting Enhanced Employee Analytics Pipeline
+2025-08-31 01:56:31,704 - __main__ - INFO - Phase 1: Data Collection & Preprocessing
+2025-08-31 01:56:31,704 - data_prep - INFO - Generating synthetic dataset with 20000 employees
+2025-08-31 01:56:32,641 - data_prep - INFO - Raw dataset saved to data/employee_dataset_raw.csv
+2025-08-31 01:56:32,642 - data_prep - INFO - Preprocessing dataset
+2025-08-31 01:56:33,213 - data_prep - INFO - Processed dataset saved to data/employee_dataset.csv
+2025-08-31 01:56:33,217 - data_prep - INFO - Promotion distribution: {0: 16400, 1: 3600} (rates: {0: 0.82, 1: 0.18})
+2025-08-31 01:56:33,217 - data_prep - INFO - Bonus distribution: {0: 13000, 1: 7000} (rates: {0: 0.65, 1: 0.35})
+2025-08-31 01:56:33,218 - data_prep - INFO - Demotion distribution: {0: 19600, 1: 400} (rates: {0: 0.98, 1: 0.02})
+2025-08-31 01:56:33,218 - data_prep - INFO - Creating EDA visualizations
+2025-08-31 01:56:36,658 - data_prep - INFO - EDA visualizations saved to results/
+2025-08-31 01:56:36,659 - __main__ - INFO - Phase 2a: Enhanced Clustering Analysis
+2025-08-31 01:56:36,659 - clustering_analysis - INFO - Loading data for clustering analysis
+2025-08-31 01:56:36,765 - clustering_analysis - INFO - VaDE embeddings loaded successfully
+2025-08-31 01:56:36,765 - clustering_analysis - INFO - Applying dimensionality reduction techniques
+2025-08-31 01:57:53,117 - clustering_analysis - INFO - Dimensionality reduction completed:
+2025-08-31 01:57:53,118 - clustering_analysis - INFO -   Original: 18 features
+2025-08-31 01:57:53,118 - clustering_analysis - INFO -   PCA: 16 components (0.954 variance)
+2025-08-31 01:57:53,118 - clustering_analysis - INFO -   UMAP: 15 components
+2025-08-31 01:57:53,118 - clustering_analysis - INFO - Finding optimal number of clusters
+2025-08-31 01:58:24,015 - clustering_analysis - INFO - Optimal k (Silhouette): 7
+2025-08-31 01:58:24,015 - clustering_analysis - INFO - Optimal k (Calinski-Harabasz): 10
+2025-08-31 01:58:24,704 - clustering_analysis - INFO - Performing clustering comparison
+2025-08-31 01:58:24,705 - clustering_analysis - INFO - Applying KMeans_5
+2025-08-31 01:58:27,930 - clustering_analysis - INFO -   KMeans_5: 5 clusters, Silhouette: 0.644, Calinski-Harabasz: 44361.0
+2025-08-31 01:58:27,930 - clustering_analysis - INFO - Applying KMeans_6
+2025-08-31 01:58:31,048 - clustering_analysis - INFO -   KMeans_6: 6 clusters, Silhouette: 0.682, Calinski-Harabasz: 50684.9
+2025-08-31 01:58:31,049 - clustering_analysis - INFO - Applying KMeans_7
+2025-08-31 01:58:34,220 - clustering_analysis - INFO -   KMeans_7: 7 clusters, Silhouette: 0.693, Calinski-Harabasz: 65946.4
+2025-08-31 01:58:34,220 - clustering_analysis - INFO - Applying GMM_5
+2025-08-31 01:58:37,561 - clustering_analysis - INFO -   GMM_5: 5 clusters, Silhouette: 0.602, Calinski-Harabasz: 37045.7
+2025-08-31 01:58:37,561 - clustering_analysis - INFO - Applying GMM_6
+2025-08-31 01:58:40,839 - clustering_analysis - INFO -   GMM_6: 6 clusters, Silhouette: 0.681, Calinski-Harabasz: 50497.5
+2025-08-31 01:58:40,839 - clustering_analysis - INFO - Applying Hierarchical_5
+2025-08-31 01:58:51,307 - clustering_analysis - INFO -   Hierarchical_5: 5 clusters, Silhouette: 0.637, Calinski-Harabasz: 42501.5
+2025-08-31 01:58:51,307 - clustering_analysis - INFO - Applying Hierarchical_6
+2025-08-31 01:59:01,312 - clustering_analysis - INFO -   Hierarchical_6: 6 clusters, Silhouette: 0.671, Calinski-Harabasz: 47051.3
+2025-08-31 01:59:01,313 - clustering_analysis - INFO - Applying DBSCAN
+2025-08-31 01:59:05,635 - clustering_analysis - INFO -   DBSCAN: 5 clusters, Silhouette: 0.197, Calinski-Harabasz: 7113.4
+2025-08-31 01:59:08,510 - clustering_analysis - INFO -   VaDE: 8 clusters, Silhouette: 0.639, Calinski-Harabasz: 39885.5
+2025-08-31 01:59:08,510 - clustering_analysis - INFO - Creating clustering visualizations
+2025-08-31 01:59:21,313 - clustering_analysis - INFO - Analyzing cluster business value
+2025-08-31 01:59:21,313 - clustering_analysis - INFO - Using KMeans_7 for business analysis
+2025-08-31 01:59:23,525 - clustering_analysis - INFO - Business insights generated and saved to results/cluster_business_insights.json
+2025-08-31 01:59:23,540 - clustering_analysis - INFO - Best clustering method: KMeans_7
+2025-08-31 01:59:23,540 - clustering_analysis - INFO - Silhouette score: 0.693
+2025-08-31 01:59:23,540 - clustering_analysis - INFO - Best clustering model and assignments saved
+2025-08-31 01:59:23,540 - __main__ - INFO - Phase 2b: VaDE Deep Clustering
+2025-08-31 01:59:23,546 - vade_model - INFO - Loading preprocessed data
+2025-08-31 01:59:23,615 - vade_model - INFO - Applying dimensionality reduction (PCA + UMAP)
+2025-08-31 01:59:23,629 - vade_model - INFO - PCA: Reduced from 18 to 16 dimensions
+2025-08-31 01:59:23,629 - vade_model - INFO - PCA explained variance ratio: 0.954
+2025-08-31 01:59:37,074 - vade_model - INFO - UMAP: Further reduced to 15 dimensions
+2025-08-31 01:59:39,300 - vade_model - INFO - Dimensionality reduction visualization saved to results/
+2025-08-31 01:59:39,310 - vade_model - INFO - Training VaDE model for 200 epochs
+2025-08-31 01:59:39,328 - vade_model - INFO - Initializing clusters with improved K-means strategy
+2025-08-31 01:59:39,328 - vade_model - INFO - Pre-training autoencoder...
+2025-08-31 01:59:39,718 - vade_model - INFO - Pre-training Epoch 0, Loss: 2.8074
+2025-08-31 01:59:42,562 - vade_model - INFO - Pre-training Epoch 10, Loss: 0.1196
+2025-08-31 01:59:45,407 - vade_model - INFO - Pre-training Epoch 20, Loss: 0.0880
+2025-08-31 01:59:48,269 - vade_model - INFO - Pre-training Epoch 30, Loss: 0.0743
+2025-08-31 01:59:51,118 - vade_model - INFO - Pre-training Epoch 40, Loss: 0.0689
+2025-08-31 01:59:53,682 - vade_model - INFO - Autoencoder pre-training completed
+2025-08-31 01:59:55,678 - vade_model - INFO - Best K-means inertia: 10387.9834
+2025-08-31 01:59:55,681 - vade_model - INFO - Enhanced cluster initialization completed
+2025-08-31 01:59:56,175 - vade_model - INFO - Epoch 0, Loss: -441.4930, Active Clusters: 4
+2025-08-31 02:00:04,246 - vade_model - INFO - Epoch 20, Loss: -2136.0047, Active Clusters: 4
+2025-08-31 02:00:12,216 - vade_model - INFO - Epoch 40, Loss: -2287.3578, Active Clusters: 4
+2025-08-31 02:00:20,437 - vade_model - INFO - Epoch 60, Loss: -2428.3939, Active Clusters: 4
+2025-08-31 02:04:06,026 - vade_model - INFO - Epoch 80, Loss: -2562.5781, Active Clusters: 4
+2025-08-31 02:04:14,021 - vade_model - INFO - Epoch 100, Loss: -2689.7009, Active Clusters: 4
+2025-08-31 02:04:22,092 - vade_model - INFO - Epoch 120, Loss: -2814.2047, Active Clusters: 4
+2025-08-31 02:04:29,996 - vade_model - INFO - Epoch 140, Loss: -2934.7078, Active Clusters: 4
+2025-08-31 02:04:38,020 - vade_model - INFO - Epoch 160, Loss: -3057.7368, Active Clusters: 4
+2025-08-31 02:04:45,941 - vade_model - INFO - Epoch 180, Loss: -3194.8300, Active Clusters: 3
+2025-08-31 02:04:53,418 - vade_model - INFO - VaDE model saved to models/vade_model.pth
+2025-08-31 02:04:54,023 - vade_model - INFO - Final model has 3 active clusters
+2025-08-31 02:04:54,024 - vade_model - INFO - Generating embeddings and cluster assignments
+2025-08-31 02:04:54,042 - vade_model - INFO - VaDE produced 3 unique clusters
+2025-08-31 02:04:54,042 - vade_model - INFO -   Cluster 1: 2481 employees (12.4%)
+2025-08-31 02:04:54,042 - vade_model - INFO -   Cluster 5: 4573 employees (22.9%)
+2025-08-31 02:04:54,042 - vade_model - INFO -   Cluster 6: 12946 employees (64.7%)
+2025-08-31 02:04:54,042 - vade_model - INFO - Cluster mixing coefficients: [0.22306335 0.12471791 0.17205577 0.13079399 0.14088887 0.09574586
+ 0.11273432]
+2025-08-31 02:04:54,188 - vade_model - INFO - Embeddings saved to data/employee_embeddings.csv
+2025-08-31 02:04:54,188 - vade_model - INFO - Creating cluster visualizations
+2025-08-31 02:05:57,417 - vade_model - INFO - Cluster visualizations saved to results/
+2025-08-31 02:05:57,425 - vade_model - INFO - Running K-means clustering comparison
+2025-08-31 02:06:01,085 - vade_model - INFO - K-means with 3 clusters: Silhouette score = 0.952
+2025-08-31 02:06:04,611 - vade_model - INFO - K-means with 4 clusters: Silhouette score = 0.395
+2025-08-31 02:06:08,236 - vade_model - INFO - K-means with 5 clusters: Silhouette score = 0.405
+2025-08-31 02:06:11,755 - vade_model - INFO - K-means with 6 clusters: Silhouette score = 0.313
+2025-08-31 02:06:15,297 - vade_model - INFO - K-means with 7 clusters: Silhouette score = 0.122
+2025-08-31 02:06:19,966 - vade_model - INFO - K-means with 8 clusters: Silhouette score = 0.118
+2025-08-31 02:06:25,099 - vade_model - INFO - K-means with 9 clusters: Silhouette score = 0.103
+2025-08-31 02:06:25,099 - vade_model - INFO - Best K-means clustering: 3 clusters with silhouette score 0.952
+2025-08-31 02:15:50,507 - __main__ - WARNING - VaDE clustering failed: Can't call numpy() on Tensor that requires grad. Use tensor.detach().numpy() instead.. Continuing with traditional clustering.
+2025-08-31 02:15:50,508 - __main__ - INFO - Phase 3: Feature Engineering & Integration
+2025-08-31 02:15:50,508 - feature_engineering - INFO - Merging original features with embeddings and clusters
+2025-08-31 02:15:50,587 - feature_engineering - INFO - Enriched dataset shape: (20000, 41)
+2025-08-31 02:15:50,587 - feature_engineering - INFO - Creating engineered features
+2025-08-31 02:15:50,597 - feature_engineering - INFO - Created 15 engineered features
+2025-08-31 02:15:51,088 - feature_engineering - INFO - Enriched dataset saved to data/employee_enriched.csv
+2025-08-31 02:15:51,088 - feature_engineering - INFO - Analyzing feature importance and relationships
+2025-08-31 02:15:58,130 - feature_engineering - INFO - Creating enriched feature correlation analysis
+2025-08-31 02:16:00,039 - feature_engineering - INFO - Found 90 highly correlated feature pairs
+2025-08-31 02:16:00,040 - feature_engineering - INFO - Analyzing cluster characteristics
+2025-08-31 02:16:01,391 - feature_engineering - INFO - Cluster analysis completed and saved to results/
+2025-08-31 02:16:01,391 - __main__ - INFO - Phase 4: Supervised Learning Models
+2025-08-31 02:16:01,392 - supervised_models - INFO - Training supervised models
+2025-08-31 02:16:01,392 - supervised_models - INFO - Loading enriched dataset
+2025-08-31 02:16:01,475 - supervised_models - INFO - Dataset shape: (20000, 45)
+2025-08-31 02:16:01,475 - supervised_models - INFO - Features: 45
+2025-08-31 02:16:01,475 - supervised_models - INFO - Feature columns saved to models/feature_columns.json
+2025-08-31 02:16:01,475 - supervised_models - INFO - Training models for promotion
+2025-08-31 02:16:01,476 - supervised_models - INFO - promotion class distribution: {0: 16400, 1: 3600}
+2025-08-31 02:16:01,492 - supervised_models - INFO - Training XGBoost for promotion
+2025-08-31 02:16:32,346 - supervised_models - INFO - XGBoost best params for promotion: {'learning_rate': 0.1, 'max_depth': 6, 'n_estimators': 100}
+2025-08-31 02:16:32,347 - supervised_models - INFO - Training Neural Network for promotion
+2025-08-31 02:16:32,887 - supervised_models - INFO - NN Epoch 0, Loss: 0.4258
+2025-08-31 02:16:37,252 - supervised_models - INFO - NN Epoch 10, Loss: 0.1974
+2025-08-31 02:16:41,609 - supervised_models - INFO - NN Epoch 20, Loss: 0.1900
+2025-08-31 02:16:45,970 - supervised_models - INFO - NN Epoch 30, Loss: 0.1770
+2025-08-31 02:16:50,284 - supervised_models - INFO - NN Epoch 40, Loss: 0.1743
+2025-08-31 02:16:54,234 - supervised_models - INFO - Training models for bonus
+2025-08-31 02:16:54,237 - supervised_models - INFO - bonus class distribution: {0: 13000, 1: 7000}
+2025-08-31 02:16:54,262 - supervised_models - INFO - Training XGBoost for bonus
+2025-08-31 02:17:27,398 - supervised_models - INFO - XGBoost best params for bonus: {'learning_rate': 0.1, 'max_depth': 3, 'n_estimators': 200}
+2025-08-31 02:17:27,398 - supervised_models - INFO - Training Neural Network for bonus
+2025-08-31 02:17:27,908 - supervised_models - INFO - NN Epoch 0, Loss: 0.3855
+2025-08-31 02:17:32,227 - supervised_models - INFO - NN Epoch 10, Loss: 0.2619
+2025-08-31 02:17:36,567 - supervised_models - INFO - NN Epoch 20, Loss: 0.2504
+2025-08-31 02:17:41,643 - supervised_models - INFO - NN Epoch 30, Loss: 0.2415
+2025-08-31 02:17:46,629 - supervised_models - INFO - NN Epoch 40, Loss: 0.2352
+2025-08-31 02:17:50,704 - supervised_models - INFO - Training models for demotion
+2025-08-31 02:17:50,708 - supervised_models - INFO - demotion class distribution: {0: 19600, 1: 400}
+2025-08-31 02:17:50,729 - supervised_models - INFO - Training XGBoost for demotion
+2025-08-31 02:18:18,415 - supervised_models - INFO - XGBoost best params for demotion: {'learning_rate': 0.1, 'max_depth': 3, 'n_estimators': 100}
+2025-08-31 02:18:18,416 - supervised_models - INFO - Training Neural Network for demotion
+2025-08-31 02:18:18,924 - supervised_models - INFO - NN Epoch 0, Loss: 0.4705
+2025-08-31 02:18:23,149 - supervised_models - INFO - NN Epoch 10, Loss: 0.0784
+2025-08-31 02:18:27,380 - supervised_models - INFO - NN Epoch 20, Loss: 0.0706
+2025-08-31 02:18:31,592 - supervised_models - INFO - NN Epoch 30, Loss: 0.0681
+2025-08-31 02:18:35,844 - supervised_models - INFO - NN Epoch 40, Loss: 0.0604
+2025-08-31 02:18:39,635 - supervised_models - INFO - Model training completed
+2025-08-31 02:18:39,636 - supervised_models - INFO - Evaluating models
+2025-08-31 02:18:39,636 - supervised_models - INFO - Evaluating models for promotion
+2025-08-31 02:18:39,658 - supervised_models - INFO - XGBoost - promotion: Accuracy: 0.927, F1: 0.782, AUC-ROC: 0.972
+2025-08-31 02:18:39,662 - supervised_models - INFO - Neural Network - promotion: Accuracy: 0.922, F1: 0.767, AUC-ROC: 0.964
+2025-08-31 02:18:41,452 - supervised_models - INFO - Evaluating models for bonus
+2025-08-31 02:18:41,474 - supervised_models - INFO - XGBoost - bonus: Accuracy: 0.903, F1: 0.858, AUC-ROC: 0.967
+2025-08-31 02:18:41,480 - supervised_models - INFO - Neural Network - bonus: Accuracy: 0.888, F1: 0.836, AUC-ROC: 0.959
+2025-08-31 02:18:43,202 - supervised_models - INFO - Evaluating models for demotion
+2025-08-31 02:18:43,218 - supervised_models - INFO - XGBoost - demotion: Accuracy: 0.980, F1: 0.000, AUC-ROC: 0.882
+2025-08-31 02:18:43,223 - supervised_models - INFO - Neural Network - demotion: Accuracy: 0.980, F1: 0.000, AUC-ROC: 0.846
+2025-08-31 02:18:44,890 - supervised_models - INFO - Saving results summary
+2025-08-31 02:18:45,975 - supervised_models - INFO - Model evaluation completed and results saved
+2025-08-31 02:18:45,975 - __main__ - INFO - Phase 5: Model Explainability
+2025-08-31 02:18:45,976 - explainability - INFO - Loading models and data for explainability analysis
+2025-08-31 02:18:46,100 - explainability - INFO - Models and data loaded successfully
+2025-08-31 02:18:46,100 - explainability - INFO - Generating model explanations
+2025-08-31 02:18:46,100 - explainability - INFO - Loading models and data for explainability analysis
+2025-08-31 02:18:46,198 - explainability - INFO - Models and data loaded successfully
+2025-08-31 02:18:46,200 - explainability - INFO - Generating explanations for promotion
+2025-08-31 02:18:46,200 - explainability - INFO - Generating SHAP explanations for promotion
+2025-08-31 02:18:47,812 - explainability - INFO - Skipping waterfall plot for promotion (large dataset optimization)
+2025-08-31 02:18:47,834 - explainability - INFO - Generating LIME explanations for promotion
+2025-08-31 02:18:47,974 - explainability - WARNING - LIME explanations failed for promotion: training data did not have the following fields: age, salary, performance_score, years_at_company, internal_email_response_time, collaboration_tool_activity, meeting_participation_score, task_resolution_time, code_commits, client_satisfaction_score, error_defect_rate, training_hours_completed, skill_acquisition_rate, mentorship_participation, pto_sick_leave_usage, employee_survey_score, gender_encoded, department_encoded, embedding_0, embedding_1, embedding_2, embedding_3, embedding_4, embedding_5, embedding_6, embedding_7, embedding_8, embedding_9, embedding_10, embedding_11, embedding_12, embedding_13, embedding_14, cluster_id, performance_salary_ratio, experience_performance, productivity_score, engagement_score, communication_efficiency, work_life_balance, performance_score_cluster_mean, salary_cluster_mean, years_at_company_cluster_mean, performance_vs_cluster, salary_vs_cluster
+2025-08-31 02:18:47,974 - explainability - INFO - Continuing with SHAP explanations only
+2025-08-31 02:18:47,974 - explainability - INFO - Generating explanations for bonus
+2025-08-31 02:18:47,974 - explainability - INFO - Generating SHAP explanations for bonus
+2025-08-31 02:18:49,188 - explainability - INFO - Skipping waterfall plot for bonus (large dataset optimization)
+2025-08-31 02:18:49,210 - explainability - INFO - Generating LIME explanations for bonus
+2025-08-31 02:18:49,347 - explainability - WARNING - LIME explanations failed for bonus: training data did not have the following fields: age, salary, performance_score, years_at_company, internal_email_response_time, collaboration_tool_activity, meeting_participation_score, task_resolution_time, code_commits, client_satisfaction_score, error_defect_rate, training_hours_completed, skill_acquisition_rate, mentorship_participation, pto_sick_leave_usage, employee_survey_score, gender_encoded, department_encoded, embedding_0, embedding_1, embedding_2, embedding_3, embedding_4, embedding_5, embedding_6, embedding_7, embedding_8, embedding_9, embedding_10, embedding_11, embedding_12, embedding_13, embedding_14, cluster_id, performance_salary_ratio, experience_performance, productivity_score, engagement_score, communication_efficiency, work_life_balance, performance_score_cluster_mean, salary_cluster_mean, years_at_company_cluster_mean, performance_vs_cluster, salary_vs_cluster
+2025-08-31 02:18:49,347 - explainability - INFO - Continuing with SHAP explanations only
+2025-08-31 02:18:49,347 - explainability - INFO - Generating explanations for demotion
+2025-08-31 02:18:49,347 - explainability - INFO - Generating SHAP explanations for demotion
+2025-08-31 02:18:50,506 - explainability - INFO - Skipping waterfall plot for demotion (large dataset optimization)
+2025-08-31 02:18:50,526 - explainability - INFO - Generating LIME explanations for demotion
+2025-08-31 02:18:50,673 - explainability - WARNING - LIME explanations failed for demotion: training data did not have the following fields: age, salary, performance_score, years_at_company, internal_email_response_time, collaboration_tool_activity, meeting_participation_score, task_resolution_time, code_commits, client_satisfaction_score, error_defect_rate, training_hours_completed, skill_acquisition_rate, mentorship_participation, pto_sick_leave_usage, employee_survey_score, gender_encoded, department_encoded, embedding_0, embedding_1, embedding_2, embedding_3, embedding_4, embedding_5, embedding_6, embedding_7, embedding_8, embedding_9, embedding_10, embedding_11, embedding_12, embedding_13, embedding_14, cluster_id, performance_salary_ratio, experience_performance, productivity_score, engagement_score, communication_efficiency, work_life_balance, performance_score_cluster_mean, salary_cluster_mean, years_at_company_cluster_mean, performance_vs_cluster, salary_vs_cluster
+2025-08-31 02:18:50,673 - explainability - INFO - Continuing with SHAP explanations only
+2025-08-31 02:18:50,673 - explainability - INFO - Creating explainability dashboard data
+2025-08-31 02:18:50,679 - explainability - INFO - Processed SHAP data for promotion: 45 features
+2025-08-31 02:18:50,683 - explainability - INFO - Processed SHAP data for bonus: 45 features
+2025-08-31 02:18:50,688 - explainability - INFO - Processed SHAP data for demotion: 45 features
+2025-08-31 02:18:50,689 - explainability - INFO - Saved explainability summary to results/explainability_summary.json
+2025-08-31 02:18:51,909 - explainability - INFO - Created feature importance comparison visualization
+2025-08-31 02:18:51,909 - explainability - INFO - Explainability dashboard data created
+2025-08-31 02:18:51,909 - explainability - INFO - Explainability analysis completed
+2025-08-31 02:18:51,909 - __main__ - INFO - Pipeline completed successfully in 0:22:20.204989
+2025-08-31 02:18:51,909 - __main__ - INFO - Results saved to 'results/' directory
+2025-08-31 02:18:51,909 - __main__ - INFO - Models saved to 'models/' directory
+2025-08-31 02:18:51,909 - __main__ - INFO - Run 'streamlit run src/dashboard.py' to view the dashboard
+2025-08-31 03:30:18,225 - __main__ - INFO - Running full pipeline with all components
+2025-08-31 03:30:18,225 - __main__ - INFO - Starting Enhanced Employee Analytics Pipeline
+2025-08-31 03:30:18,225 - __main__ - INFO - Phase 1: Data Collection & Preprocessing
+2025-08-31 03:30:18,225 - data_prep - INFO - Generating synthetic dataset with 20000 employees
+2025-08-31 03:30:19,151 - data_prep - INFO - Raw dataset saved to data/employee_dataset_raw.csv
+2025-08-31 03:30:19,151 - data_prep - INFO - Preprocessing dataset
+2025-08-31 03:30:19,751 - data_prep - INFO - Processed dataset saved to data/employee_dataset.csv
+2025-08-31 03:30:19,756 - data_prep - INFO - Promotion distribution: {0: 16400, 1: 3600} (rates: {0: 0.82, 1: 0.18})
+2025-08-31 03:30:19,756 - data_prep - INFO - Bonus distribution: {0: 13000, 1: 7000} (rates: {0: 0.65, 1: 0.35})
+2025-08-31 03:30:19,757 - data_prep - INFO - Demotion distribution: {0: 19600, 1: 400} (rates: {0: 0.98, 1: 0.02})
+2025-08-31 03:30:19,757 - data_prep - INFO - Creating EDA visualizations
+2025-08-31 03:30:23,072 - data_prep - INFO - EDA visualizations saved to results/
+2025-08-31 03:30:23,073 - __main__ - INFO - Phase 2a: Enhanced Clustering Analysis
+2025-08-31 03:30:23,073 - clustering_analysis - INFO - Loading data for clustering analysis
+2025-08-31 03:30:23,178 - clustering_analysis - INFO - VaDE embeddings loaded successfully
+2025-08-31 03:30:23,178 - clustering_analysis - INFO - Applying dimensionality reduction techniques
+2025-08-31 03:31:43,436 - clustering_analysis - INFO - Dimensionality reduction completed:
+2025-08-31 03:31:43,438 - clustering_analysis - INFO -   Original: 18 features
+2025-08-31 03:31:43,438 - clustering_analysis - INFO -   PCA: 16 components (0.954 variance)
+2025-08-31 03:31:43,438 - clustering_analysis - INFO -   UMAP: 15 components
+2025-08-31 03:31:43,438 - clustering_analysis - INFO - Finding optimal number of clusters
+2025-08-31 03:32:13,267 - clustering_analysis - INFO - Optimal k (Silhouette): 7
+2025-08-31 03:32:13,268 - clustering_analysis - INFO - Optimal k (Calinski-Harabasz): 10
+2025-08-31 03:32:14,037 - clustering_analysis - INFO - Performing clustering comparison
+2025-08-31 03:32:14,037 - clustering_analysis - INFO - Applying KMeans_5
+2025-08-31 03:32:17,275 - clustering_analysis - INFO -   KMeans_5: 5 clusters, Silhouette: 0.644, Calinski-Harabasz: 44361.0
+2025-08-31 03:32:17,275 - clustering_analysis - INFO - Applying KMeans_6
+2025-08-31 03:32:20,636 - clustering_analysis - INFO -   KMeans_6: 6 clusters, Silhouette: 0.682, Calinski-Harabasz: 50684.9
+2025-08-31 03:32:20,637 - clustering_analysis - INFO - Applying KMeans_7
+2025-08-31 03:32:23,806 - clustering_analysis - INFO -   KMeans_7: 7 clusters, Silhouette: 0.693, Calinski-Harabasz: 65946.4
+2025-08-31 03:32:23,806 - clustering_analysis - INFO - Applying GMM_5
+2025-08-31 03:32:27,162 - clustering_analysis - INFO -   GMM_5: 5 clusters, Silhouette: 0.602, Calinski-Harabasz: 37045.7
+2025-08-31 03:32:27,163 - clustering_analysis - INFO - Applying GMM_6
+2025-08-31 03:32:30,503 - clustering_analysis - INFO -   GMM_6: 6 clusters, Silhouette: 0.681, Calinski-Harabasz: 50497.5
+2025-08-31 03:32:30,503 - clustering_analysis - INFO - Applying Hierarchical_5
+2025-08-31 03:32:40,909 - clustering_analysis - INFO -   Hierarchical_5: 5 clusters, Silhouette: 0.637, Calinski-Harabasz: 42501.5
+2025-08-31 03:32:40,910 - clustering_analysis - INFO - Applying Hierarchical_6
+2025-08-31 03:32:50,884 - clustering_analysis - INFO -   Hierarchical_6: 6 clusters, Silhouette: 0.671, Calinski-Harabasz: 47051.3
+2025-08-31 03:32:50,884 - clustering_analysis - INFO - Applying DBSCAN
+2025-08-31 03:32:55,213 - clustering_analysis - INFO -   DBSCAN: 5 clusters, Silhouette: 0.197, Calinski-Harabasz: 7113.4
+2025-08-31 03:32:58,007 - clustering_analysis - INFO -   VaDE: 9 clusters, Silhouette: 0.535, Calinski-Harabasz: 47656.7
+2025-08-31 03:32:58,007 - clustering_analysis - INFO - Creating clustering visualizations
+2025-08-31 03:33:11,092 - clustering_analysis - INFO - Analyzing cluster business value
+2025-08-31 03:33:11,092 - clustering_analysis - INFO - Using KMeans_7 for business analysis
+2025-08-31 03:33:13,083 - clustering_analysis - INFO - Business insights generated and saved to results/cluster_business_insights.json
+2025-08-31 03:33:13,097 - clustering_analysis - INFO - Best clustering method: KMeans_7
+2025-08-31 03:33:13,097 - clustering_analysis - INFO - Silhouette score: 0.693
+2025-08-31 03:33:13,098 - clustering_analysis - INFO - Best clustering model and assignments saved
+2025-08-31 03:33:13,098 - __main__ - INFO - Phase 2b: VaDE Deep Clustering
+2025-08-31 03:33:13,101 - vade_model - INFO - Loading preprocessed data
+2025-08-31 03:33:13,169 - vade_model - INFO - Applying dimensionality reduction (PCA + UMAP)
+2025-08-31 03:33:13,190 - vade_model - INFO - PCA: Reduced from 18 to 16 dimensions
+2025-08-31 03:33:13,190 - vade_model - INFO - PCA explained variance ratio: 0.954
+2025-08-31 03:33:26,642 - vade_model - INFO - UMAP: Further reduced to 15 dimensions
+2025-08-31 03:33:28,857 - vade_model - INFO - Dimensionality reduction visualization saved to results/
+2025-08-31 03:33:28,865 - vade_model - INFO - Training VaDE model for 300 epochs
+2025-08-31 03:33:28,881 - vade_model - INFO - Initializing clusters with improved K-means strategy
+2025-08-31 03:33:28,881 - vade_model - INFO - Pre-training autoencoder...
+2025-08-31 03:33:29,267 - vade_model - INFO - Pre-training Epoch 0, Loss: 4.0048
+2025-08-31 03:33:32,225 - vade_model - INFO - Pre-training Epoch 10, Loss: 0.1825
+2025-08-31 03:33:35,172 - vade_model - INFO - Pre-training Epoch 20, Loss: 0.1026
+2025-08-31 03:33:38,116 - vade_model - INFO - Pre-training Epoch 30, Loss: 0.0830
+2025-08-31 03:33:41,067 - vade_model - INFO - Pre-training Epoch 40, Loss: 0.0703
+2025-08-31 03:33:43,777 - vade_model - INFO - Autoencoder pre-training completed
+2025-08-31 03:33:57,360 - vade_model - INFO - Best K-means inertia: 5980.2085
+2025-08-31 03:33:57,365 - vade_model - INFO - Enhanced cluster initialization completed
+2025-08-31 03:33:57,931 - vade_model - INFO - Epoch 0, Loss: -1714.2215, Active Clusters: 2
+2025-08-31 03:34:07,318 - vade_model - INFO - Epoch 20, Loss: -2946.7423, Active Clusters: 2
+2025-08-31 03:34:16,628 - vade_model - INFO - Epoch 40, Loss: -3170.4174, Active Clusters: 2
+2025-08-31 03:34:25,923 - vade_model - INFO - Epoch 60, Loss: -3356.7953, Active Clusters: 2
+2025-08-31 03:34:35,369 - vade_model - INFO - Epoch 80, Loss: -3532.5373, Active Clusters: 2
+2025-08-31 03:34:44,684 - vade_model - INFO - Epoch 100, Loss: -3699.3152, Active Clusters: 2
+2025-08-31 03:34:54,159 - vade_model - INFO - Epoch 120, Loss: -3867.2246, Active Clusters: 2
+2025-08-31 03:35:03,478 - vade_model - INFO - Epoch 140, Loss: -4027.4216, Active Clusters: 2
+2025-08-31 03:35:12,932 - vade_model - INFO - Epoch 160, Loss: -4190.5822, Active Clusters: 2
+2025-08-31 03:35:22,222 - vade_model - INFO - Epoch 180, Loss: -4354.7370, Active Clusters: 2
+2025-08-31 03:35:31,538 - vade_model - INFO - Epoch 200, Loss: -4512.6175, Active Clusters: 2
+2025-08-31 03:35:41,080 - vade_model - INFO - Epoch 220, Loss: -4670.0127, Active Clusters: 2
+2025-08-31 03:35:50,518 - vade_model - INFO - Epoch 240, Loss: -4832.8148, Active Clusters: 2
+2025-08-31 03:35:59,998 - vade_model - INFO - Epoch 260, Loss: -4964.8117, Active Clusters: 1
+2025-08-31 03:36:12,148 - vade_model - INFO - Epoch 280, Loss: -5091.2630, Active Clusters: 1
+2025-08-31 03:36:22,567 - vade_model - INFO - VaDE model saved to models/vade_model.pth
+2025-08-31 03:36:23,175 - vade_model - INFO - Final model has 1 active clusters
+2025-08-31 03:36:23,175 - vade_model - INFO - Generating embeddings and cluster assignments
+2025-08-31 03:36:23,199 - vade_model - INFO - VaDE produced 1 unique clusters
+2025-08-31 03:36:23,199 - vade_model - INFO -   Cluster 4: 20000 employees (100.0%)
+2025-08-31 03:36:23,199 - vade_model - INFO - Cluster mixing coefficients: [0.10682628 0.15608908 0.1039039  0.07137414 0.10365007 0.13456689
+ 0.07589605 0.13580348 0.06043529 0.05145484]
+2025-08-31 03:36:23,199 - vade_model - WARNING - VaDE clustering failed - attempting post-processing fix
+2025-08-31 03:36:23,199 - vade_model - INFO - Applying post-processing to fix clustering
+2025-08-31 03:36:27,779 - vade_model - INFO -   K-means with 10 clusters: silhouette = 0.047
+2025-08-31 03:36:31,874 - vade_model - INFO -   K-means with 9 clusters: silhouette = 0.047
+2025-08-31 03:36:36,307 - vade_model - INFO -   K-means with 11 clusters: silhouette = 0.039
+2025-08-31 03:36:36,308 - vade_model - INFO - Post-processing successful: 9 clusters, silhouette = 0.047
+2025-08-31 03:36:36,308 - vade_model - INFO - Post-processing resulted in 9 clusters
+2025-08-31 03:36:36,504 - vade_model - INFO - Embeddings saved to data/employee_embeddings.csv
+2025-08-31 03:36:36,504 - vade_model - INFO - Creating cluster visualizations
+2025-08-31 03:37:48,732 - vade_model - INFO - Cluster visualizations saved to results/
+2025-08-31 03:37:48,740 - vade_model - INFO - Running K-means clustering comparison
+2025-08-31 03:37:52,215 - vade_model - INFO - K-means with 3 clusters: Silhouette score = 0.111
+2025-08-31 03:37:55,781 - vade_model - INFO - K-means with 4 clusters: Silhouette score = 0.082
+2025-08-31 03:37:59,118 - vade_model - INFO - K-means with 5 clusters: Silhouette score = 0.081
+2025-08-31 03:38:02,778 - vade_model - INFO - K-means with 6 clusters: Silhouette score = 0.077
+2025-08-31 03:38:06,469 - vade_model - INFO - K-means with 7 clusters: Silhouette score = 0.068
+2025-08-31 03:38:10,260 - vade_model - INFO - K-means with 8 clusters: Silhouette score = 0.058
+2025-08-31 03:38:14,591 - vade_model - INFO - K-means with 9 clusters: Silhouette score = 0.047
+2025-08-31 03:38:14,591 - vade_model - INFO - Best K-means clustering: 3 clusters with silhouette score 0.111
+2025-08-31 03:39:20,257 - vade_model - INFO - K-means comparison saved to results/clustering_comparison.png
+2025-08-31 03:39:20,257 - vade_model - INFO - VaDE training summary saved to results/vade_training_summary.json
+2025-08-31 03:39:20,257 - __main__ - INFO - VaDE clustering completed successfully
+2025-08-31 03:39:20,257 - __main__ - INFO - Phase 3: Feature Engineering & Integration
+2025-08-31 03:39:20,257 - feature_engineering - INFO - Merging original features with embeddings and clusters
+2025-08-31 03:39:20,325 - feature_engineering - INFO - Enriched dataset shape: (20000, 46)
+2025-08-31 03:39:20,325 - feature_engineering - INFO - Creating engineered features
+2025-08-31 03:39:20,333 - feature_engineering - INFO - Created 15 engineered features
+2025-08-31 03:39:20,878 - feature_engineering - INFO - Enriched dataset saved to data/employee_enriched.csv
+2025-08-31 03:39:20,878 - feature_engineering - INFO - Analyzing feature importance and relationships
+2025-08-31 03:39:28,498 - feature_engineering - INFO - Creating enriched feature correlation analysis
+2025-08-31 03:39:30,461 - feature_engineering - INFO - Found 17 highly correlated feature pairs
+2025-08-31 03:39:30,461 - feature_engineering - INFO - Analyzing cluster characteristics
+2025-08-31 03:39:31,876 - feature_engineering - INFO - Cluster analysis completed and saved to results/
+2025-08-31 03:39:31,876 - __main__ - INFO - Phase 4: Supervised Learning Models
+2025-08-31 03:39:31,876 - supervised_models - INFO - Training supervised models
+2025-08-31 03:39:31,876 - supervised_models - INFO - Loading enriched dataset
+2025-08-31 03:39:31,960 - supervised_models - INFO - Dataset shape: (20000, 50)
+2025-08-31 03:39:31,960 - supervised_models - INFO - Features: 50
+2025-08-31 03:39:31,960 - supervised_models - INFO - Feature columns saved to models/feature_columns.json
+2025-08-31 03:39:31,960 - supervised_models - INFO - Training models for promotion
+2025-08-31 03:39:31,961 - supervised_models - INFO - promotion class distribution: {0: 16400, 1: 3600}
+2025-08-31 03:39:31,972 - supervised_models - INFO - Training XGBoost for promotion
+2025-08-31 03:40:11,799 - supervised_models - INFO - XGBoost best params for promotion: {'learning_rate': 0.1, 'max_depth': 6, 'n_estimators': 100}
+2025-08-31 03:40:11,799 - supervised_models - INFO - Training Neural Network for promotion
+2025-08-31 03:40:12,319 - supervised_models - INFO - NN Epoch 0, Loss: 0.4188
+2025-08-31 03:40:16,590 - supervised_models - INFO - NN Epoch 10, Loss: 0.1912
+2025-08-31 03:40:20,863 - supervised_models - INFO - NN Epoch 20, Loss: 0.1806
+2025-08-31 03:40:25,126 - supervised_models - INFO - NN Epoch 30, Loss: 0.1622
+2025-08-31 03:40:29,392 - supervised_models - INFO - NN Epoch 40, Loss: 0.1564
+2025-08-31 03:40:33,228 - supervised_models - INFO - Training models for bonus
+2025-08-31 03:40:33,228 - supervised_models - INFO - bonus class distribution: {0: 13000, 1: 7000}
+2025-08-31 03:40:33,242 - supervised_models - INFO - Training XGBoost for bonus
+2025-08-31 03:41:10,552 - supervised_models - INFO - XGBoost best params for bonus: {'learning_rate': 0.1, 'max_depth': 3, 'n_estimators': 100}
+2025-08-31 03:41:10,553 - supervised_models - INFO - Training Neural Network for bonus
+2025-08-31 03:41:11,059 - supervised_models - INFO - NN Epoch 0, Loss: 0.3950
+2025-08-31 03:41:15,327 - supervised_models - INFO - NN Epoch 10, Loss: 0.2558
+2025-08-31 03:41:19,583 - supervised_models - INFO - NN Epoch 20, Loss: 0.2384
+2025-08-31 03:41:23,825 - supervised_models - INFO - NN Epoch 30, Loss: 0.2283
+2025-08-31 03:41:28,082 - supervised_models - INFO - NN Epoch 40, Loss: 0.2150
+2025-08-31 03:41:31,933 - supervised_models - INFO - Training models for demotion
+2025-08-31 03:41:31,934 - supervised_models - INFO - demotion class distribution: {0: 19600, 1: 400}
+2025-08-31 03:41:31,945 - supervised_models - INFO - Training XGBoost for demotion
+2025-08-31 03:42:03,123 - supervised_models - INFO - XGBoost best params for demotion: {'learning_rate': 0.1, 'max_depth': 3, 'n_estimators': 100}
+2025-08-31 03:42:03,123 - supervised_models - INFO - Training Neural Network for demotion
+2025-08-31 03:42:03,633 - supervised_models - INFO - NN Epoch 0, Loss: 0.4712
+2025-08-31 03:42:07,920 - supervised_models - INFO - NN Epoch 10, Loss: 0.0733
+2025-08-31 03:42:12,230 - supervised_models - INFO - NN Epoch 20, Loss: 0.0599
+2025-08-31 03:42:16,518 - supervised_models - INFO - NN Epoch 30, Loss: 0.0499
+2025-08-31 03:42:20,798 - supervised_models - INFO - NN Epoch 40, Loss: 0.0442
+2025-08-31 03:42:24,647 - supervised_models - INFO - Model training completed
+2025-08-31 03:42:24,647 - supervised_models - INFO - Evaluating models
+2025-08-31 03:42:24,647 - supervised_models - INFO - Evaluating models for promotion
+2025-08-31 03:42:24,661 - supervised_models - INFO - XGBoost - promotion: Accuracy: 0.928, F1: 0.789, AUC-ROC: 0.973
+2025-08-31 03:42:24,666 - supervised_models - INFO - Neural Network - promotion: Accuracy: 0.910, F1: 0.742, AUC-ROC: 0.957
+2025-08-31 03:42:26,329 - supervised_models - INFO - Evaluating models for bonus
+2025-08-31 03:42:26,343 - supervised_models - INFO - XGBoost - bonus: Accuracy: 0.896, F1: 0.850, AUC-ROC: 0.964
+2025-08-31 03:42:26,348 - supervised_models - INFO - Neural Network - bonus: Accuracy: 0.879, F1: 0.826, AUC-ROC: 0.949
+2025-08-31 03:42:27,983 - supervised_models - INFO - Evaluating models for demotion
+2025-08-31 03:42:27,998 - supervised_models - INFO - XGBoost - demotion: Accuracy: 0.980, F1: 0.000, AUC-ROC: 0.856
+2025-08-31 03:42:28,002 - supervised_models - INFO - Neural Network - demotion: Accuracy: 0.970, F1: 0.033, AUC-ROC: 0.809
+2025-08-31 03:42:29,936 - supervised_models - INFO - Saving results summary
+2025-08-31 03:42:30,969 - supervised_models - INFO - Model evaluation completed and results saved
+2025-08-31 03:42:30,969 - __main__ - INFO - Phase 5: Model Explainability
+2025-08-31 03:42:30,969 - explainability - INFO - Loading models and data for explainability analysis
+2025-08-31 03:42:31,104 - explainability - INFO - Models and data loaded successfully
+2025-08-31 03:42:31,104 - explainability - INFO - Generating model explanations
+2025-08-31 03:42:31,104 - explainability - INFO - Loading models and data for explainability analysis
+2025-08-31 03:42:31,218 - explainability - INFO - Models and data loaded successfully
+2025-08-31 03:42:31,218 - explainability - INFO - Generating explanations for promotion
+2025-08-31 03:42:31,218 - explainability - INFO - Generating SHAP explanations for promotion
+2025-08-31 03:42:32,773 - explainability - INFO - Skipping waterfall plot for promotion (large dataset optimization)
+2025-08-31 03:42:32,798 - explainability - INFO - Generating LIME explanations for promotion
+2025-08-31 03:42:32,935 - explainability - WARNING - LIME explanations failed for promotion: training data did not have the following fields: age, salary, performance_score, years_at_company, internal_email_response_time, collaboration_tool_activity, meeting_participation_score, task_resolution_time, code_commits, client_satisfaction_score, error_defect_rate, training_hours_completed, skill_acquisition_rate, mentorship_participation, pto_sick_leave_usage, employee_survey_score, gender_encoded, department_encoded, embedding_0, embedding_1, embedding_2, embedding_3, embedding_4, embedding_5, embedding_6, embedding_7, embedding_8, embedding_9, embedding_10, embedding_11, embedding_12, embedding_13, embedding_14, embedding_15, embedding_16, embedding_17, embedding_18, embedding_19, cluster_id, performance_salary_ratio, experience_performance, productivity_score, engagement_score, communication_efficiency, work_life_balance, performance_score_cluster_mean, salary_cluster_mean, years_at_company_cluster_mean, performance_vs_cluster, salary_vs_cluster
+2025-08-31 03:42:32,935 - explainability - INFO - Continuing with SHAP explanations only
+2025-08-31 03:42:32,935 - explainability - INFO - Generating explanations for bonus
+2025-08-31 03:42:32,935 - explainability - INFO - Generating SHAP explanations for bonus
+2025-08-31 03:42:34,140 - explainability - INFO - Skipping waterfall plot for bonus (large dataset optimization)
+2025-08-31 03:42:34,162 - explainability - INFO - Generating LIME explanations for bonus
+2025-08-31 03:42:34,287 - explainability - WARNING - LIME explanations failed for bonus: training data did not have the following fields: age, salary, performance_score, years_at_company, internal_email_response_time, collaboration_tool_activity, meeting_participation_score, task_resolution_time, code_commits, client_satisfaction_score, error_defect_rate, training_hours_completed, skill_acquisition_rate, mentorship_participation, pto_sick_leave_usage, employee_survey_score, gender_encoded, department_encoded, embedding_0, embedding_1, embedding_2, embedding_3, embedding_4, embedding_5, embedding_6, embedding_7, embedding_8, embedding_9, embedding_10, embedding_11, embedding_12, embedding_13, embedding_14, embedding_15, embedding_16, embedding_17, embedding_18, embedding_19, cluster_id, performance_salary_ratio, experience_performance, productivity_score, engagement_score, communication_efficiency, work_life_balance, performance_score_cluster_mean, salary_cluster_mean, years_at_company_cluster_mean, performance_vs_cluster, salary_vs_cluster
+2025-08-31 03:42:34,287 - explainability - INFO - Continuing with SHAP explanations only
+2025-08-31 03:42:34,287 - explainability - INFO - Generating explanations for demotion
+2025-08-31 03:42:34,287 - explainability - INFO - Generating SHAP explanations for demotion
+2025-08-31 03:42:35,512 - explainability - INFO - Skipping waterfall plot for demotion (large dataset optimization)
+2025-08-31 03:42:35,537 - explainability - INFO - Generating LIME explanations for demotion
+2025-08-31 03:42:35,691 - explainability - WARNING - LIME explanations failed for demotion: training data did not have the following fields: age, salary, performance_score, years_at_company, internal_email_response_time, collaboration_tool_activity, meeting_participation_score, task_resolution_time, code_commits, client_satisfaction_score, error_defect_rate, training_hours_completed, skill_acquisition_rate, mentorship_participation, pto_sick_leave_usage, employee_survey_score, gender_encoded, department_encoded, embedding_0, embedding_1, embedding_2, embedding_3, embedding_4, embedding_5, embedding_6, embedding_7, embedding_8, embedding_9, embedding_10, embedding_11, embedding_12, embedding_13, embedding_14, embedding_15, embedding_16, embedding_17, embedding_18, embedding_19, cluster_id, performance_salary_ratio, experience_performance, productivity_score, engagement_score, communication_efficiency, work_life_balance, performance_score_cluster_mean, salary_cluster_mean, years_at_company_cluster_mean, performance_vs_cluster, salary_vs_cluster
+2025-08-31 03:42:35,691 - explainability - INFO - Continuing with SHAP explanations only
+2025-08-31 03:42:35,691 - explainability - INFO - Creating explainability dashboard data
+2025-08-31 03:42:35,697 - explainability - INFO - Processed SHAP data for promotion: 50 features
+2025-08-31 03:42:35,701 - explainability - INFO - Processed SHAP data for bonus: 50 features
+2025-08-31 03:42:35,706 - explainability - INFO - Processed SHAP data for demotion: 50 features
+2025-08-31 03:42:35,707 - explainability - INFO - Saved explainability summary to results/explainability_summary.json
+2025-08-31 03:42:36,576 - explainability - INFO - Created feature importance comparison visualization
+2025-08-31 03:42:36,576 - explainability - INFO - Explainability dashboard data created
+2025-08-31 03:42:36,576 - explainability - INFO - Explainability analysis completed
+2025-08-31 03:42:36,576 - __main__ - INFO - Pipeline completed successfully in 0:12:18.351004
+2025-08-31 03:42:36,576 - __main__ - INFO - Results saved to 'results/' directory
+2025-08-31 03:42:36,576 - __main__ - INFO - Models saved to 'models/' directory
+2025-08-31 03:42:36,576 - __main__ - INFO - Run 'streamlit run src/dashboard.py' to view the dashboard

@@ -1,0 +1,79 @@
+[
+  {
+    "cluster_id": 0,
+    "archetype": "Top Contributors",
+    "size": 2481,
+    "key_metrics": {
+      "performance": "3.33",
+      "promotion_rate": "22.9%",
+      "salary": "\u20b9693,821"
+    },
+    "recommendation": "Succession planning, stretch assignments"
+  },
+  {
+    "cluster_id": 1,
+    "archetype": "Core Workforce",
+    "size": 3834,
+    "key_metrics": {
+      "performance": "3.13",
+      "promotion_rate": "15.5%",
+      "salary": "\u20b9499,680"
+    },
+    "recommendation": "Standard development programs, regular feedback"
+  },
+  {
+    "cluster_id": 2,
+    "archetype": "Core Workforce",
+    "size": 4489,
+    "key_metrics": {
+      "performance": "3.17",
+      "promotion_rate": "15.2%",
+      "salary": "\u20b9492,423"
+    },
+    "recommendation": "Standard development programs, regular feedback"
+  },
+  {
+    "cluster_id": 3,
+    "archetype": "Core Workforce",
+    "size": 2097,
+    "key_metrics": {
+      "performance": "3.11",
+      "promotion_rate": "15.6%",
+      "salary": "\u20b9713,414"
+    },
+    "recommendation": "Standard development programs, regular feedback"
+  },
+  {
+    "cluster_id": 4,
+    "archetype": "Top Contributors",
+    "size": 2585,
+    "key_metrics": {
+      "performance": "3.28",
+      "promotion_rate": "23.3%",
+      "salary": "\u20b9485,385"
+    },
+    "recommendation": "Succession planning, stretch assignments"
+  },
+  {
+    "cluster_id": 5,
+    "archetype": "Core Workforce",
+    "size": 2526,
+    "key_metrics": {
+      "performance": "3.18",
+      "promotion_rate": "15.2%",
+      "salary": "\u20b9682,774"
+    },
+    "recommendation": "Standard development programs, regular feedback"
+  },
+  {
+    "cluster_id": 6,
+    "archetype": "Top Contributors",
+    "size": 1988,
+    "key_metrics": {
+      "performance": "3.26",
+      "promotion_rate": "22.2%",
+      "salary": "\u20b9592,495"
+    },
+    "recommendation": "Succession planning, stretch assignments"
+  }
+]

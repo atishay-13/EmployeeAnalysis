@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🚀 Ultimate Employee Clustering Service</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 2rem;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            padding: 3rem;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .header h1 {
+            font-size: 2.5rem;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 1rem;
+        }
+
+        .header p {
+            font-size: 1.2rem;
+            color: #666;
+            margin-bottom: 2rem;
+        }
+
+        .service-features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1rem;
+            margin-bottom: 3rem;
+        }
+
+        .feature-card {
+            background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+            color: white;
+            padding: 1.5rem;
+            border-radius: 15px;
+            text-align: center;
+        }
+
+        .feature-card h3 {
+            margin-bottom: 0.5rem;
+        }
+
+        .upload-section {
+            background: #f8f9fa;
+            padding: 2rem;
+            border-radius: 15px;
+            margin-bottom: 2rem;
+        }
+
+        .upload-section h2 {
+            color: #667eea;
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+            color: #555;
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 1rem;
+            border: 2px solid #e1e5e9;
+            border-radius: 10px;
+            font-size: 1rem;
+            transition: border-color 0.3s ease;
+        }
+
+        .form-control:focus {
+            outline: none;
+            border-color: #667eea;
+        }
+
+        .file-upload {
+            position: relative;
+            display: inline-block;
+            width: 100%;
+        }
+
+        .file-upload input[type=file] {
+            position: absolute;
+            left: -9999px;
+        }
+
+        .file-upload-label {
+            display: block;
+            padding: 2rem;
+            border: 3px dashed #667eea;
+            border-radius: 15px;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            background: white;
+        }
+
+        .file-upload-label:hover {
+            background: #f8f9fa;
+            border-color: #764ba2;
+        }
+
+        .file-upload-label.dragover {
+            background: #e3f2fd;
+            border-color: #2196f3;
+        }
+
+        .upload-btn {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            padding: 1.5rem 3rem;
+            border-radius: 15px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: transform 0.3s ease;
+            width: 100%;
+        }
+
+        .upload-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(102, 126, 234, 0.4);
+        }
+
+        .upload-btn:disabled {
+            background: #ccc;
+            cursor: not-allowed;
+            transform: none;
+        }
+
+        .results-section {
+            display: none;
+            background: #f8f9fa;
+            padding: 2rem;
+            border-radius: 15px;
+            margin-top: 2rem;
+        }
+
+        .results-section.show {
+            display: block;
+        }
+
+        .cluster-result {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 10px;
+            margin-bottom: 1rem;
+            border-left: 4px solid #667eea;
+        }
+
+        .download-links {
+            display: flex;
+            gap: 1rem;
+            margin-top: 2rem;
+        }
+
+        .download-btn {
+            background: #28a745;
+            color: white;
+            padding: 1rem 2rem;
+            border: none;
+            border-radius: 10px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: background 0.3s ease;
+        }
+
+        .download-btn:hover {
+            background: #218838;
+        }
+
+        .loading {
+            display: none;
+            text-align: center;
+            padding: 2rem;
+        }
+
+        .spinner {
+            width: 50px;
+            height: 50px;
+            border: 4px solid #f3f3f3;
+            border-top: 4px solid #667eea;
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+            margin: 0 auto 1rem;
+        }
+
+        @keyframes spin {
+            0% {
+                transform: rotate(0deg);
+            }
+
+            100% {
+                transform: rotate(360deg);
+            }
+        }
+
+        .error {
+            background: #f8d7da;
+            color: #721c24;
+            padding: 1rem;
+            border-radius: 10px;
+            margin: 1rem 0;
+            border-left: 4px solid #dc3545;
+        }
+
+        .success {
+            background: #d4edda;
+            color: #155724;
+            padding: 1rem;
+            border-radius: 10px;
+            margin: 1rem 0;
+            border-left: 4px solid #28a745;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🚀 Ultimate Employee Clustering Service</h1>
+            <p>AI-powered employee analytics using VaDE deep learning</p>
+
+            <div class="service-features">
+                <div class="feature-card">
+                    <h3>🧠 AI Clustering</h3>
+                    <p>19 employee archetypes</p>
+                </div>
+                <div class="feature-card">
+                    <h3>📊 Deep Analysis</h3>
+                    <p>85 comprehensive attributes</p>
+                </div>
+                <div class="feature-card">
+                    <h3>⚡ Fast Results</h3>
+                    <p>Analysis in minutes</p>
+                </div>
+                <div class="feature-card">
+                    <h3>🎯 Performance</h3>
+                    <p>Employee evaluation</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="upload-section">
+            <h2>📤 Upload Your Employee Dataset</h2>
+
+            <form id="uploadForm">
+                <div class="form-group">
+                    <label for="companyName">Company Name (Optional)</label>
+                    <input type="text" id="companyName" class="form-control" placeholder="Your Company Name">
+                </div>
+
+                <div class="form-group">
+                    <label for="analysisName">Analysis Name (Optional)</label>
+                    <input type="text" id="analysisName" class="form-control" placeholder="Q4 2024 Employee Analysis">
+                </div>
+
+                <div class="form-group">
+                    <label for="modelType">VaDE Model</label>
+                    <select id="modelType" class="form-control">
+                        <option value="ultimate">🏆 Ultimate VaDE (19 clusters, 85 attributes) - Recommended</option>
+                        <option value="ultra_advanced">🚀 Ultra-Advanced VaDE (15+ clusters, 79 attributes)</option>
+                        <option value="advanced">⭐ Advanced VaDE (15 clusters, 46 attributes)</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Employee Data File (CSV)</label>
+                    <div class="file-upload">
+                        <input type="file" id="fileInput" accept=".csv" required>
+                        <label for="fileInput" class="file-upload-label" id="fileLabel">
+                            <div style="font-size: 3rem; margin-bottom: 1rem;">📊</div>
+                            <div style="font-size: 1.2rem; font-weight: 600; margin-bottom: 0.5rem;">
+                                Click to upload or drag & drop your CSV file
+                            </div>
+                            <div style="color: #666;">
+                                Supported: CSV files with employee data<br>
+                                Recommended columns: employee_id, age, salary, performance_score, department
+                            </div>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="analysisType">Analysis Type</label>
+                    <select id="analysisType" class="form-control">
+                        <option value="full">🎯 Full Analysis (Clustering + Performance + Recommendations)</option>
+                        <option value="performance">📊 Performance Evaluation Focus</option>
+                        <option value="clustering">🧠 Clustering Analysis Only</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>
+                        <input type="checkbox" id="includeEmbeddings" checked> Include neural embeddings in results
+                    </label>
+                </div>
+
+                <div class="form-group">
+                    <label>
+                        <input type="checkbox" id="includeRecommendations" checked> Include business recommendations
+                    </label>
+                </div>
+
+                <div class="form-group">
+                    <label>
+                        <input type="checkbox" id="includePerformance" checked> Include performance evaluation
+                    </label>
+                </div>
+
+                <button type="submit" class="upload-btn" id="uploadBtn">
+                    🚀 Analyze Employee Data
+                </button>
+            </form>
+        </div>
+
+        <div class="loading" id="loading">
+            <div class="spinner"></div>
+            <h3>🧠 AI is analyzing your employee data...</h3>
+            <p>This may take a few minutes depending on dataset size</p>
+        </div>
+
+        <div class="results-section" id="results">
+            <h2>🎉 Analysis Results</h2>
+            <div id="resultsContent">
+                <!-- Results will be populated here -->
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const API_BASE = 'http://localhost:8000';
+
+        // File upload handling
+        const fileInput = document.getElementById('fileInput');
+        const fileLabel = document.getElementById('fileLabel');
+        const uploadForm = document.getElementById('uploadForm');
+        const uploadBtn = document.getElementById('uploadBtn');
+        const loading = document.getElementById('loading');
+        const results = document.getElementById('results');
+
+        fileInput.addEventListener('change', function (e) {
+            const file = e.target.files[0];
+            if (file) {
+                fileLabel.innerHTML = `
+                    <div style="font-size: 2rem; margin-bottom: 1rem;">✅</div>
+                    <div style="font-size: 1.2rem; font-weight: 600; color: #28a745;">
+                        ${file.name}
+                    </div>
+                    <div style="color: #666;">
+                        ${(file.size / 1024 / 1024).toFixed(2)} MB - Ready to analyze
+                    </div>
+                `;
+            }
+        });
+
+        // Drag and drop
+        fileLabel.addEventListener('dragover', function (e) {
+            e.preventDefault();
+            fileLabel.classList.add('dragover');
+        });
+
+        fileLabel.addEventListener('dragleave', function (e) {
+            e.preventDefault();
+            fileLabel.classList.remove('dragover');
+        });
+
+        fileLabel.addEventListener('drop', function (e) {
+            e.preventDefault();
+            fileLabel.classList.remove('dragover');
+
+            const files = e.dataTransfer.files;
+            if (files.length > 0) {
+                fileInput.files = files;
+                fileInput.dispatchEvent(new Event('change'));
+            }
+        });
+
+        // Form submission
+        uploadForm.addEventListener('submit', async function (e) {
+            e.preventDefault();
+
+            const file = fileInput.files[0];
+            if (!file) {
+                alert('Please select a CSV file');
+                return;
+            }
+
+            // Show loading
+            loading.style.display = 'block';
+            results.classList.remove('show');
+            uploadBtn.disabled = true;
+
+            try {
+                // Determine endpoint based on analysis type
+                const analysisType = document.getElementById('analysisType').value;
+                const endpoint = analysisType === 'performance' ? '/evaluate-performance' : '/analyze';
+
+                // Prepare form data
+                const formData = new FormData();
+                formData.append('file', file);
+                formData.append('model_type', document.getElementById('modelType').value);
+
+                if (endpoint === '/analyze') {
+                    formData.append('include_embeddings', document.getElementById('includeEmbeddings').checked);
+                    formData.append('include_recommendations', document.getElementById('includeRecommendations').checked);
+                    formData.append('include_performance', document.getElementById('includePerformance').checked);
+                } else {
+                    // Performance evaluation endpoint
+                    const evaluationName = document.getElementById('analysisName').value || 'Performance Evaluation';
+                    formData.append('evaluation_name', evaluationName);
+                }
+
+                const companyName = document.getElementById('companyName').value;
+                const analysisName = document.getElementById('analysisName').value;
+
+                if (companyName) formData.append('company_name', companyName);
+                if (analysisName && endpoint === '/analyze') formData.append('analysis_name', analysisName);
+
+                // Submit to API
+                const response = await fetch(`${API_BASE}${endpoint}`, {
+                    method: 'POST',
+                    body: formData
+                });
+
+                if (!response.ok) {
+                    const error = await response.json();
+                    throw new Error(error.detail || 'Analysis failed');
+                }
+
+                const result = await response.json();
+
+                // Hide loading
+                loading.style.display = 'none';
+                uploadBtn.disabled = false;
+
+                // Show results
+                if (endpoint === '/evaluate-performance') {
+                    displayPerformanceResults(result);
+                } else {
+                    displayResults(result);
+                }
+                results.classList.add('show');
+
+            } catch (error) {
+                console.error('Analysis error:', error);
+                loading.style.display = 'none';
+                uploadBtn.disabled = false;
+
+                const errorDiv = document.createElement('div');
+                errorDiv.className = 'error';
+                errorDiv.innerHTML = `
+                    <h3>❌ Analysis Failed</h3>
+                    <p>${error.message}</p>
+                    <p>Please check your CSV file format and try again.</p>
+                `;
+
+                results.innerHTML = '';
+                results.appendChild(errorDiv);
+                results.classList.add('show');
+            }
+        });
+
+        function displayPerformanceResults(result) {
+            const resultsContent = document.getElementById('resultsContent');
+
+            resultsContent.innerHTML = `
+                <div class="success">
+                    <h3>🎯 Performance Evaluation Completed!</h3>
+                    <p><strong>Evaluation ID:</strong> ${result.evaluation_id}</p>
+                    <p><strong>Model Used:</strong> ${result.model_used}</p>
+                    <p><strong>Employees Analyzed:</strong> ${result.total_employees.toLocaleString()}</p>
+                    <p><strong>Performance Clusters:</strong> ${result.clusters_identified}</p>
+                </div>
+
+                <div class="cluster-result">
+                    <h3>📊 Performance Summary</h3>
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; margin-top: 1rem;">
+                        <div style="background: #d4edda; padding: 1.5rem; border-radius: 8px; text-align: center; border-left: 4px solid #28a745;">
+                            <div style="font-weight: bold; color: #155724;">High Performers</div>
+                            <div style="font-size: 2rem; font-weight: bold; color: #28a745;">${result.performance_summary.high_performers}</div>
+                            <div style="font-size: 0.9rem; color: #666;">clusters</div>
+                        </div>
+                        <div style="background: #cce5ff; padding: 1.5rem; border-radius: 8px; text-align: center; border-left: 4px solid #007bff;">
+                            <div style="font-weight: bold; color: #004085;">Solid Contributors</div>
+                            <div style="font-size: 2rem; font-weight: bold; color: #007bff;">${result.performance_summary.solid_contributors}</div>
+                            <div style="font-size: 0.9rem; color: #666;">clusters</div>
+                        </div>
+                        <div style="background: #fff3cd; padding: 1.5rem; border-radius: 8px; text-align: center; border-left: 4px solid #ffc107;">
+                            <div style="font-weight: bold; color: #856404;">Needs Improvement</div>
+                            <div style="font-size: 2rem; font-weight: bold; color: #ffc107;">${result.performance_summary.needs_improvement}</div>
+                            <div style="font-size: 0.9rem; color: #666;">clusters</div>
+                        </div>
+                        <div style="background: ${result.performance_summary.retention_risk_level === 'High' ? '#f8d7da' : result.performance_summary.retention_risk_level === 'Medium' ? '#fff3cd' : '#d4edda'}; padding: 1.5rem; border-radius: 8px; text-align: center; border-left: 4px solid ${result.performance_summary.retention_risk_level === 'High' ? '#dc3545' : result.performance_summary.retention_risk_level === 'Medium' ? '#ffc107' : '#28a745'};">
+                            <div style="font-weight: bold; color: ${result.performance_summary.retention_risk_level === 'High' ? '#721c24' : result.performance_summary.retention_risk_level === 'Medium' ? '#856404' : '#155724'};">Retention Risk</div>
+                            <div style="font-size: 1.5rem; font-weight: bold; color: ${result.performance_summary.retention_risk_level === 'High' ? '#dc3545' : result.performance_summary.retention_risk_level === 'Medium' ? '#ffc107' : '#28a745'};">${result.performance_summary.retention_risk_level}</div>
+                            <div style="font-size: 0.9rem; color: #666;">overall</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="cluster-result">
+                    <h3>🎯 Key Performance Insights</h3>
+                    ${result.key_insights.map(insight => `
+                        <div style="background: white; padding: 1rem; margin: 0.5rem 0; border-radius: 8px; border-left: 4px solid ${insight.priority === 'High' ? '#dc3545' : insight.priority === 'Critical' ? '#ff6b6b' : '#667eea'};">
+                            <h4 style="color: ${insight.priority === 'High' ? '#dc3545' : insight.priority === 'Critical' ? '#ff6b6b' : '#667eea'};">
+                                ${insight.category} (${insight.priority} Priority)
+                            </h4>
+                            <p><strong>Action:</strong> ${insight.action}</p>
+                            <p><strong>Expected Impact:</strong> ${insight.expected_impact}</p>
+                        </div>
+                    `).join('')}
+                </div>
+
+                <div class="download-links">
+                    ${result.download_links && result.download_links.performance_evaluation ? `
+                        <a href="${API_BASE}${result.download_links.performance_evaluation}" class="download-btn">
+                            🎯 Download Performance Evaluation
+                        </a>
+                    ` : ''}
+                    ${result.download_links && result.download_links.performance_report ? `
+                        <a href="${API_BASE}${result.download_links.performance_report}" class="download-btn">
+                            📊 Download Performance Report
+                        </a>
+                    ` : ''}
+                    ${!result.download_links || (!result.download_links.performance_evaluation && !result.download_links.performance_report) ? `
+                        <div style="text-align: center; color: #666; padding: 1rem;">
+                            <p>📊 Analysis results are ready!</p>
+                            <p>Download functionality will be available in the full version.</p>
+                        </div>
+                    ` : ''}
+                </div>
+            `;
+        }
+
+        function displayResults(result) {
+            const resultsContent = document.getElementById('resultsContent');
+
+            resultsContent.innerHTML = `
+                <div class="success">
+                    <h3>✅ Analysis Completed Successfully!</h3>
+                    <p><strong>Analysis ID:</strong> ${result.analysis_id}</p>
+                    <p><strong>Model Used:</strong> ${result.model_used}</p>
+                    <p><strong>Clusters Found:</strong> ${result.clusters_found}</p>
+                    <p><strong>Employees Analyzed:</strong> ${result.total_employees.toLocaleString()}</p>
+                </div>
+
+                <div class="cluster-result">
+                    <h3>🎯 Cluster Distribution</h3>
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 1rem; margin-top: 1rem;">
+                        ${result.cluster_distribution && Object.keys(result.cluster_distribution).length > 0 ?
+                    Object.entries(result.cluster_distribution).map(([cluster, count]) => `
+                                <div style="background: #e3f2fd; padding: 1rem; border-radius: 8px; text-align: center;">
+                                    <div style="font-weight: bold; color: #1976d2;">${cluster}</div>
+                                    <div style="font-size: 1.5rem; font-weight: bold;">${count}</div>
+                                    <div style="font-size: 0.9rem; color: #666;">${(count / result.total_employees * 100).toFixed(1)}%</div>
+                                </div>
+                            `).join('') :
+                    `<div style="text-align: center; color: #666; padding: 2rem;">
+                                <p>✅ Analysis completed successfully!</p>
+                                <p><strong>Clusters:</strong> ${result.clusters_identified || result.clusters_found || 'Multiple'}</p>
+                                <p><strong>Employees:</strong> ${result.total_employees}</p>
+                                <p><strong>Model:</strong> ${result.model_used}</p>
+                            </div>`
+                }
+                    </div>
+                </div>
+
+                <div class="cluster-result">
+                    <h3>📊 Top Employee Archetypes</h3>
+                    ${result.cluster_profiles && result.cluster_profiles.length > 0 ? 
+                        result.cluster_profiles.slice(0, 5).map(profile => `
+                            <div style="background: white; padding: 1rem; margin: 0.5rem 0; border-radius: 8px; border-left: 4px solid #667eea;">
+                                <h4>${profile.archetype || `Cluster ${profile.cluster_id}`} (${profile.size} employees - ${profile.percentage}%)</h4>
+                                <p style="color: #666; margin-top: 0.5rem;">
+                                    ${profile.description || 'Key characteristics based on your data patterns'}
+                                </p>
+                            </div>
+                        `).join('') :
+                        `<div style="text-align: center; color: #666; padding: 2rem;">
+                            <p>✅ Employee archetypes identified and analyzed</p>
+                            <p>Detailed cluster profiles available in downloadable reports</p>
+                        </div>`
+                    }
+                </div>
+
+                ${(result.recommendations || result.key_insights) ? `
+                    <div class="cluster-result">
+                        <h3>💡 Business Recommendations</h3>
+                        ${(result.recommendations || result.key_insights).slice(0, 3).map(rec => `
+                            <div style="background: white; padding: 1rem; margin: 0.5rem 0; border-radius: 8px; border-left: 4px solid #28a745;">
+                                <h4>${rec.category || rec.archetype || 'Business Insight'} ${rec.priority ? `(${rec.priority} Priority)` : ''}</h4>
+                                <p><strong>Action:</strong> ${rec.action || (rec.development_focus ? rec.development_focus.join(', ') : 'Strategic recommendation')}</p>
+                                <p><strong>Expected Impact:</strong> ${rec.expected_impact || rec.business_impact || 'Positive business impact expected'}</p>
+                            </div>
+                        `).join('')}
+                    </div>
+                ` : ''}
+
+                <div class="download-links">
+                    ${result.download_links && result.download_links.cluster_assignments ? `
+                        <a href="${API_BASE}${result.download_links.cluster_assignments}" class="download-btn">
+                            📊 Download Cluster Assignments
+                        </a>
+                    ` : ''}
+                    ${result.download_links && result.download_links.embeddings ? `
+                        <a href="${API_BASE}${result.download_links.embeddings}" class="download-btn">
+                            🧠 Download Neural Embeddings
+                        </a>
+                    ` : ''}
+                    ${result.download_links && result.download_links.analysis_report ? `
+                        <a href="${API_BASE}${result.download_links.analysis_report}" class="download-btn">
+                            📄 Download Full Report
+                        </a>
+                    ` : ''}
+                    ${!result.download_links || Object.keys(result.download_links).length === 0 ? `
+                        <div style="text-align: center; color: #666; padding: 1rem;">
+                            <p>📊 Analysis completed successfully!</p>
+                            <p>Results are processed and ready for review.</p>
+                        </div>
+                    ` : ''}
+                </div>
+            `;
+        }
+
+        // Check API status on load
+        window.addEventListener('load', async function () {
+            try {
+                const response = await fetch(`${API_BASE}/`);
+                if (response.ok) {
+                    const info = await response.json();
+                    console.log('✅ API service available:', info);
+                } else {
+                    throw new Error('API not responding');
+                }
+            } catch (error) {
+                console.error('❌ API service not available:', error);
+                const errorDiv = document.createElement('div');
+                errorDiv.className = 'error';
+                errorDiv.innerHTML = `
+                    <h3>⚠️ Service Not Available</h3>
+                    <p>The clustering API service is not running.</p>
+                    <p>Please start the service with: <code>python api/employee_clustering_service.py</code></p>
+                `;
+                document.querySelector('.container').insertBefore(errorDiv, document.querySelector('.upload-section'));
+            }
+        });
+    </script>
+</body>
+
+</html>
